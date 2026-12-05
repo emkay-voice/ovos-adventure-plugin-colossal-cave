@@ -21,7 +21,7 @@ classifiers = [
 dependencies = []
 
 [project.optional-dependencies]
-test = ["pytest", "ovos-skill-adventure @ git+https://github.com/emkay-voice/ovos-skill-adventure"]
+test = ["pytest", "ovos-skill-adventure>=0.1.0a2"]
 
 [project.urls]
 Homepage = "https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave"
