@@ -1,0 +1,504 @@
+{
+ "format": 1,
+ "id": "colossal-cave",
+ "start": "road",
+ "win": "home",
+ "music": {
+  "style": "blues",
+  "tempo": 64,
+  "parts": [
+   "bass",
+   "piano",
+   "guitar"
+  ],
+  "volume": 0.22
+ },
+ "win_music": {
+  "style": "swing",
+  "volume": 0.35
+ },
+ "voices": {
+  "dwarf": {
+   "picture": "dwarf",
+   "at": [
+    600,
+    250,
+    140
+   ],
+   "rooms": [
+    "debris",
+    "bird",
+    "pittop",
+    "mist",
+    "nugget",
+    "fissure",
+    "westfissure",
+    "kinghall",
+    "silver",
+    "jewelry",
+    "y2"
+   ],
+   "chatter": [
+    "dwarf_1",
+    "dwarf_2",
+    "dwarf_3"
+   ],
+   "every": 7
+  }
+ },
+ "rooms": {
+  "road": {
+   "exits": {
+    "in": {
+     "to": "building"
+    },
+    "down": {
+     "to": "valley"
+    }
+   }
+  },
+  "building": {
+   "exits": {
+    "out": {
+     "to": "road"
+    },
+    "xyzzy": {
+     "to": "debris"
+    },
+    "plugh": {
+     "to": "y2"
+    },
+    "home": {
+     "locked": [
+      "has:nugget",
+      "has:diamonds",
+      "has:silver",
+      "has:jewelry"
+     ],
+     "locked_say": "treasures_missing"
+    }
+   }
+  },
+  "valley": {
+   "exits": {
+    "up": {
+     "to": "road"
+    },
+    "down": {
+     "to": "slit"
+    }
+   }
+  },
+  "slit": {
+   "exits": {
+    "up": {
+     "to": "valley"
+    },
+    "down": {
+     "to": "grate"
+    }
+   }
+  },
+  "grate": {
+   "exits": {
+    "up": {
+     "to": "slit"
+    },
+    "down": {
+     "to": "belowgrate",
+     "locked": "grate_open",
+     "locked_say": "grate_locked"
+    }
+   }
+  },
+  "belowgrate": {
+   "exits": {
+    "up": {
+     "to": "grate"
+    },
+    "west": {
+     "to": "cobble"
+    }
+   }
+  },
+  "cobble": {
+   "exits": {
+    "east": {
+     "to": "belowgrate"
+    },
+    "west": {
+     "to": "debris"
+    }
+   },
+   "dark": true
+  },
+  "debris": {
+   "exits": {
+    "east": {
+     "to": "cobble"
+    },
+    "west": {
+     "to": "bird"
+    },
+    "xyzzy": {
+     "to": "building"
+    }
+   },
+   "dark": true
+  },
+  "bird": {
+   "exits": {
+    "east": {
+     "to": "debris"
+    },
+    "west": {
+     "to": "pittop"
+    }
+   },
+   "dark": true
+  },
+  "pittop": {
+   "exits": {
+    "east": {
+     "to": "bird"
+    },
+    "down": {
+     "to": "mist"
+    }
+   },
+   "dark": true
+  },
+  "mist": {
+   "exits": {
+    "up": {
+     "to": "pittop"
+    },
+    "south": {
+     "to": "nugget"
+    },
+    "west": {
+     "to": "fissure"
+    },
+    "down": {
+     "to": "kinghall"
+    }
+   },
+   "dark": true
+  },
+  "nugget": {
+   "exits": {
+    "north": {
+     "to": "mist"
+    }
+   },
+   "dark": true
+  },
+  "fissure": {
+   "exits": {
+    "east": {
+     "to": "mist"
+    },
+    "west": {
+     "to": "westfissure",
+     "locked": "bridge_up",
+     "locked_say": "fissure_wide"
+    }
+   },
+   "dark": true
+  },
+  "westfissure": {
+   "exits": {
+    "east": {
+     "to": "fissure"
+    }
+   },
+   "dark": true
+  },
+  "kinghall": {
+   "exits": {
+    "up": {
+     "to": "mist"
+    },
+    "north": {
+     "to": "silver",
+     "locked": "snake_gone",
+     "locked_say": "snake_blocks"
+    },
+    "south": {
+     "to": "jewelry",
+     "locked": "snake_gone",
+     "locked_say": "snake_blocks"
+    }
+   },
+   "dark": true
+  },
+  "silver": {
+   "exits": {
+    "south": {
+     "to": "kinghall"
+    },
+    "north": {
+     "to": "y2"
+    }
+   },
+   "dark": true
+  },
+  "jewelry": {
+   "exits": {
+    "north": {
+     "to": "kinghall"
+    }
+   },
+   "dark": true
+  },
+  "y2": {
+   "exits": {
+    "south": {
+     "to": "silver"
+    },
+    "plugh": {
+     "to": "building"
+    }
+   },
+   "dark": true
+  },
+  "home": {
+   "exits": {}
+  }
+ },
+ "items": {
+  "lamp": {
+   "in": "building",
+   "take": true,
+   "light": true,
+   "at": [
+    470,
+    330,
+    90
+   ]
+  },
+  "keys": {
+   "in": "building",
+   "take": true,
+   "at": [
+    600,
+    380,
+    70
+   ]
+  },
+  "grate": {
+   "in": "grate",
+   "picture": "grate_thing",
+   "at": [
+    300,
+    330,
+    200
+   ]
+  },
+  "cage": {
+   "in": "cobble",
+   "take": true,
+   "at": [
+    520,
+    330,
+    90
+   ]
+  },
+  "rod": {
+   "in": "debris",
+   "take": true,
+   "at": [
+    430,
+    380,
+    110
+   ]
+  },
+  "bird": {
+   "in": "bird",
+   "picture": "bird_thing",
+   "at": [
+    380,
+    260,
+    80
+   ]
+  },
+  "snake": {
+   "in": "kinghall",
+   "visible": {
+    "unless": "snake_gone"
+   },
+   "at": [
+    300,
+    300,
+    200
+   ]
+  },
+  "fissure": {
+   "in": "fissure",
+   "picture": "fissure_thing"
+  },
+  "nugget": {
+   "in": "nugget",
+   "picture": "nugget_thing",
+   "take": true,
+   "at": [
+    380,
+    360,
+    90
+   ]
+  },
+  "diamonds": {
+   "in": "westfissure",
+   "take": true,
+   "at": [
+    400,
+    360,
+    90
+   ]
+  },
+  "silver": {
+   "in": "silver",
+   "picture": "silver_thing",
+   "take": true,
+   "at": [
+    380,
+    360,
+    100
+   ]
+  },
+  "jewelry": {
+   "in": "jewelry",
+   "picture": "jewelry_thing",
+   "take": true,
+   "at": [
+    390,
+    350,
+    100
+   ]
+  }
+ },
+ "actions": [
+  {
+   "use": "keys",
+   "on": "grate",
+   "unless": "grate_open",
+   "set": "grate_open",
+   "say": "grate_unlocked"
+  },
+  {
+   "use": "keys",
+   "on": "grate.down",
+   "unless": "grate_open",
+   "set": "grate_open",
+   "say": "grate_unlocked"
+  },
+  {
+   "take": "bird",
+   "needs": "has:cage",
+   "else": "bird_flees",
+   "say": "bird_caught"
+  },
+  {
+   "use": "bird",
+   "on": "snake",
+   "set": "snake_gone",
+   "remove": "bird",
+   "say": "snake_driven"
+  },
+  {
+   "use": "rod",
+   "on": "fissure",
+   "unless": "bridge_up",
+   "set": "bridge_up",
+   "say": "bridge_appears"
+  },
+  {
+   "use": "rod",
+   "on": "fissure.west",
+   "unless": "bridge_up",
+   "set": "bridge_up",
+   "say": "bridge_appears"
+  }
+ ],
+ "hints": [
+  {
+   "unless": "has:lamp",
+   "say": [
+    "hint_lamp",
+    "hint_lamp_2"
+   ]
+  },
+  {
+   "unless": "has:keys",
+   "say": [
+    "hint_keys"
+   ]
+  },
+  {
+   "unless": "grate_open",
+   "say": [
+    "hint_grate",
+    "hint_grate_2"
+   ]
+  },
+  {
+   "unless": "has:cage",
+   "say": [
+    "hint_cage"
+   ]
+  },
+  {
+   "unless": [
+    "has:bird",
+    "snake_gone"
+   ],
+   "say": [
+    "hint_bird"
+   ]
+  },
+  {
+   "unless": "snake_gone",
+   "say": [
+    "hint_snake",
+    "hint_snake_2"
+   ]
+  },
+  {
+   "unless": "bridge_up",
+   "say": [
+    "hint_rod",
+    "hint_rod_2"
+   ]
+  },
+  {
+   "unless": "has:nugget",
+   "say": [
+    "hint_nugget"
+   ]
+  },
+  {
+   "unless": "has:diamonds",
+   "say": [
+    "hint_diamonds"
+   ]
+  },
+  {
+   "unless": "has:silver",
+   "say": [
+    "hint_silver"
+   ]
+  },
+  {
+   "unless": "has:jewelry",
+   "say": [
+    "hint_jewelry"
+   ]
+  },
+  {
+   "say": [
+    "hint_home",
+    "hint_home_2"
+   ]
+  }
+ ]
+}

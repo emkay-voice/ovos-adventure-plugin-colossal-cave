@@ -1,0 +1,454 @@
+{
+ "title": "Die kolossale Höhle",
+ "names": [
+  "die kolossale höhle",
+  "kolossale höhle",
+  "colossal cave",
+  "die höhle",
+  "das abenteuer"
+ ],
+ "about": "Irgendwo in der Nähe liegt die Kolossale Höhle, in der andere Vermögen an Schätzen und Gold gefunden haben. Das allererste Textabenteuer, von Will Crowther und Don Woods.",
+ "intro": [
+  "Irgendwo in der Nähe liegt die Kolossale Höhle, in der andere Vermögen an Schätzen und Gold gefunden haben – doch man munkelt, dass manche, die hineingehen, nie wieder gesehen werden.",
+  "In der Höhle soll Magie wirken. Finde die vier Schätze – Gold, Diamanten, Silber und Schmuck – und bring sie zurück ins Brunnenhaus. Dann sag: geh nach Hause."
+ ],
+ "win": [
+  "Du legst die Schätze im Brunnenhaus ab: Gold, Diamanten, Silber und Schmuck. Tief unten grummelt ein Zwerg.",
+  "Du hast die Kolossale Höhle bezwungen! Dein Glück ist gemacht, und jeder Abenteurer nach dir wird sich an deinen Namen erinnern."
+ ],
+ "room.road.name": "das Ende der Straße",
+ "room.road.names": [
+  "straße",
+  "ende der straße"
+ ],
+ "room.road.description": "Du stehst am Ende einer Straße vor einem kleinen Backsteinhaus. Um dich herum ist Wald. Ein kleiner Bach fließt aus dem Haus und hinab in eine Rinne.",
+ "room.building.name": "das Brunnenhaus",
+ "room.building.names": [
+  "haus",
+  "das haus",
+  "brunnenhaus",
+  "gebäude"
+ ],
+ "room.building.description": "Du bist in einem Gebäude, einem Brunnenhaus über einer großen Quelle.",
+ "room.valley.name": "das Tal",
+ "room.valley.names": [
+  "tal",
+  "das tal"
+ ],
+ "room.valley.description": "Du bist in einem Tal im Wald neben einem Bach, der über ein felsiges Bett springt.",
+ "room.slit.name": "der Spalt im Bachbett",
+ "room.slit.names": [
+  "spalt",
+  "bachbett",
+  "bach"
+ ],
+ "room.slit.description": "Zu deinen Füßen plätschert das ganze Wasser des Baches in einen fünf Zentimeter breiten Spalt im Fels. Bachabwärts ist das Bett nackter Fels.",
+ "room.grate.name": "die Senke",
+ "room.grate.names": [
+  "senke",
+  "die senke"
+ ],
+ "room.grate.description": "Du bist in einer sechs Meter tiefen Senke mit nackter Erde am Boden. In der Erde sitzt ein starkes Stahlgitter, in Beton gefasst. Ein trockenes Bachbett führt in die Senke.",
+ "room.belowgrate.name": "die Kammer unter dem Gitter",
+ "room.belowgrate.names": [
+  "kammer"
+ ],
+ "room.belowgrate.description": "Du bist in einer kleinen Kammer unter einem Stahlgitter zur Oberfläche. Ein niedriger Gang über Pflastersteine führt nach Westen hinein.",
+ "room.cobble.name": "der Pflastergang",
+ "room.cobble.names": [
+  "pflastergang",
+  "gang",
+  "pflastersteine"
+ ],
+ "room.cobble.description": "Du kriechst über Pflastersteine in einem niedrigen Gang. Am östlichen Ende des Gangs ist ein schwaches Licht.",
+ "room.debris.name": "der Geröllraum",
+ "room.debris.names": [
+  "geröllraum",
+  "geröll"
+ ],
+ "room.debris.description": "Du bist in einem Raum voller Geröll, das von der Oberfläche hereingespült wurde. Ein niedriger, breiter Gang ist hier von Schlamm und Geröll verstopft, aber ein unbequemer Canyon führt nach oben und Westen. In den Schlamm hat jemand gekritzelt: ZAUBERWORT XYZZY.",
+ "room.bird.name": "die Vogelkammer",
+ "room.bird.names": [
+  "vogelkammer",
+  "die prächtige kammer"
+ ],
+ "room.bird.description": "Du bist in einer prächtigen Kammer, zehn Meter hoch. Die Wände sind gefrorene Flüsse aus orangem Stein. Ein unbequemer Canyon und ein guter Gang führen nach Osten und Westen hinaus.",
+ "room.pittop.name": "der Rand der kleinen Grube",
+ "room.pittop.names": [
+  "kleine grube",
+  "grube",
+  "loch"
+ ],
+ "room.pittop.description": "Zu deinen Füßen ist eine kleine Grube, aus der Spuren weißen Nebels steigen. Ein Gang nach Osten endet hier, bis auf einen kleinen Riss, der weiterführt.",
+ "room.mist.name": "die Halle der Nebel",
+ "room.mist.names": [
+  "halle der nebel",
+  "nebel",
+  "halle"
+ ],
+ "room.mist.description": "Du stehst am Ende einer riesigen Halle, die sich nach Westen erstreckt, so weit das Auge reicht. In der Nähe führt eine breite Steintreppe nach unten. Die Halle ist voller weißer Nebelschleier, die hin und her wiegen, fast als lebten sie. Ein kalter Wind weht die Treppe herauf. Es gibt einen Gang nach Süden und die Spitze einer Kuppel hinter dir.",
+ "room.nugget.name": "der niedrige Raum",
+ "room.nugget.names": [
+  "niedriger raum",
+  "goldraum"
+ ],
+ "room.nugget.description": "Das ist ein niedriger Raum mit einem groben Zettel an der Wand. Darauf steht: Das kriegst du nicht die Treppe hoch.",
+ "room.fissure.name": "das Ostufer der Spalte",
+ "room.fissure.names": [
+  "ostufer",
+  "ufer"
+ ],
+ "room.fissure.description": "Du bist am Ostufer einer Spalte, die quer durch die Halle schneidet. Der Nebel ist hier dicht, und die Spalte ist zu breit zum Springen.",
+ "room.westfissure.name": "die Westseite der Spalte",
+ "room.westfissure.names": [
+  "westseite",
+  "die andere seite"
+ ],
+ "room.westfissure.description": "Du bist auf der Westseite der Spalte in der Halle der Nebel.",
+ "room.kinghall.name": "die Halle des Bergkönigs",
+ "room.kinghall.names": [
+  "halle des bergkönigs",
+  "bergkönig",
+  "königshalle"
+ ],
+ "room.kinghall.description": "Du bist in der Halle des Bergkönigs, mit Gängen in alle Richtungen.",
+ "room.silver.name": "der niedrige Gang",
+ "room.silver.names": [
+  "niedriger gang",
+  "nordgang"
+ ],
+ "room.silver.description": "Du bist in einem niedrigen Nord-Süd-Gang an einem Loch im Boden. Das Loch führt hinunter zu einem Ost-West-Gang.",
+ "room.jewelry.name": "die südliche Seitenkammer",
+ "room.jewelry.names": [
+  "südliche seitenkammer",
+  "südkammer"
+ ],
+ "room.jewelry.description": "Du bist in der südlichen Seitenkammer.",
+ "room.y2.name": "Y2",
+ "room.y2.names": [
+  "y2",
+  "der große raum"
+ ],
+ "room.y2.description": "Du bist in einem großen Raum mit einem Gang nach Süden und einer Wand aus zerbrochenem Fels im Osten. In der Mitte steht auf einem Felsen ein großes Y2. Eine hohle Stimme sagt: PLUGH.",
+ "room.home.name": "zu Hause",
+ "room.home.names": [
+  "hause",
+  "nach hause"
+ ],
+ "room.home.description": "Zu Hause.",
+ "item.lamp.name": "die Messinglampe",
+ "item.lamp.names": [
+  "lampe",
+  "messinglampe",
+  "laterne"
+ ],
+ "item.lamp.description": "Eine glänzende Messinglampe. Sie erhellt das Dunkel, wohin du sie auch trägst.",
+ "item.lamp.here": "In der Nähe steht eine glänzende Messinglampe.",
+ "item.keys.name": "die Schlüssel",
+ "item.keys.names": [
+  "schlüssel",
+  "schlüsselbund"
+ ],
+ "item.keys.description": "Ein ganz gewöhnlicher Schlüsselbund.",
+ "item.keys.here": "Hier liegen ein paar Schlüssel auf dem Boden.",
+ "item.grate.name": "das Gitter",
+ "item.grate.names": [
+  "gitter",
+  "stahlgitter"
+ ],
+ "item.grate.description": "Ein starkes Stahlgitter, in Beton gefasst. Es ist verschlossen.",
+ "item.cage.name": "der Weidenkäfig",
+ "item.cage.names": [
+  "käfig",
+  "weidenkäfig"
+ ],
+ "item.cage.description": "Ein kleiner Käfig aus Weidengeflecht.",
+ "item.cage.here": "In der Nähe liegt ein kleiner, weggeworfener Weidenkäfig.",
+ "item.rod.name": "der schwarze Stab",
+ "item.rod.names": [
+  "stab",
+  "schwarzer stab",
+  "stern"
+ ],
+ "item.rod.description": "Ein meterlanger schwarzer Stab mit einem rostigen Stern an einem Ende.",
+ "item.rod.here": "In der Nähe liegt ein meterlanger schwarzer Stab mit einem rostigen Stern an einem Ende.",
+ "item.bird.name": "der kleine Vogel",
+ "item.bird.names": [
+  "vogel",
+  "kleiner vogel",
+  "den vogel"
+ ],
+ "item.bird.description": "Der kleine Vogel singt dir in seinem Käfig etwas vor.",
+ "item.bird.here": "Ein fröhlicher kleiner Vogel sitzt hier und singt.",
+ "item.snake.name": "die Schlange",
+ "item.snake.names": [
+  "schlange",
+  "riesenschlange",
+  "grüne schlange"
+ ],
+ "item.snake.description": "An deiner Stelle würde ich mich nicht mit ihr anlegen.",
+ "item.snake.here": "Eine riesige, grüne, wilde Schlange versperrt den Weg!",
+ "item.fissure.name": "die Spalte",
+ "item.fissure.names": [
+  "spalte",
+  "abgrund",
+  "riss"
+ ],
+ "item.fissure.description": "Die Spalte ist zu breit zum Springen. Der Nebel wirbelt darin.",
+ "item.nugget.name": "der Goldklumpen",
+ "item.nugget.names": [
+  "gold",
+  "goldklumpen",
+  "klumpen"
+ ],
+ "item.nugget.description": "Ein großer, funkelnder Goldklumpen!",
+ "item.nugget.here": "Hier liegt ein großer, funkelnder Goldklumpen!",
+ "item.diamonds.name": "die Diamanten",
+ "item.diamonds.names": [
+  "diamanten",
+  "diamant"
+ ],
+ "item.diamonds.description": "Sie scheinen von allerbester Qualität zu sein!",
+ "item.diamonds.here": "Hier liegen Diamanten!",
+ "item.silver.name": "die Silberbarren",
+ "item.silver.names": [
+  "silber",
+  "barren",
+  "silberbarren"
+ ],
+ "item.silver.description": "Die sind bestimmt ein Vermögen wert!",
+ "item.silver.here": "Hier liegen Silberbarren!",
+ "item.jewelry.name": "der Schmuck",
+ "item.jewelry.names": [
+  "schmuck",
+  "juwelen"
+ ],
+ "item.jewelry.description": "Er ist ganz exquisit!",
+ "item.jewelry.here": "Hier liegt kostbarer Schmuck!",
+ "exit.road.in.names": [
+  "osten",
+  "nach osten",
+  "rein",
+  "hinein"
+ ],
+ "exit.road.down.names": [
+  "süden",
+  "nach süden",
+  "runter",
+  "nach unten",
+  "hinunter",
+  "bachabwärts"
+ ],
+ "exit.building.out.names": [
+  "westen",
+  "nach westen",
+  "raus",
+  "hinaus"
+ ],
+ "exit.building.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.building.plugh.names": [
+  "plugh"
+ ],
+ "exit.building.home.names": [
+  "nach hause"
+ ],
+ "exit.valley.up.names": [
+  "norden",
+  "nach norden",
+  "hoch",
+  "nach oben",
+  "hinauf"
+ ],
+ "exit.valley.down.names": [
+  "süden",
+  "nach süden",
+  "runter",
+  "nach unten",
+  "hinunter",
+  "bachabwärts"
+ ],
+ "exit.slit.up.names": [
+  "norden",
+  "nach norden",
+  "hoch",
+  "nach oben",
+  "hinauf"
+ ],
+ "exit.slit.down.names": [
+  "süden",
+  "nach süden",
+  "runter",
+  "nach unten",
+  "hinunter",
+  "bachabwärts"
+ ],
+ "exit.grate.up.names": [
+  "norden",
+  "nach norden"
+ ],
+ "exit.grate.down.names": [
+  "runter",
+  "nach unten",
+  "hinunter",
+  "bachabwärts",
+  "rein",
+  "hinein"
+ ],
+ "exit.belowgrate.up.names": [
+  "hoch",
+  "nach oben",
+  "hinauf",
+  "raus",
+  "hinaus"
+ ],
+ "exit.belowgrate.west.names": [
+  "westen",
+  "nach westen",
+  "rein",
+  "hinein"
+ ],
+ "exit.cobble.east.names": [
+  "osten",
+  "nach osten"
+ ],
+ "exit.cobble.west.names": [
+  "westen",
+  "nach westen"
+ ],
+ "exit.debris.east.names": [
+  "osten",
+  "nach osten"
+ ],
+ "exit.debris.west.names": [
+  "westen",
+  "nach westen",
+  "hoch",
+  "nach oben",
+  "hinauf"
+ ],
+ "exit.debris.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.bird.east.names": [
+  "osten",
+  "nach osten"
+ ],
+ "exit.bird.west.names": [
+  "westen",
+  "nach westen"
+ ],
+ "exit.pittop.east.names": [
+  "osten",
+  "nach osten"
+ ],
+ "exit.pittop.down.names": [
+  "runter",
+  "nach unten",
+  "hinunter",
+  "bachabwärts"
+ ],
+ "exit.mist.up.names": [
+  "hoch",
+  "nach oben",
+  "hinauf"
+ ],
+ "exit.mist.south.names": [
+  "süden",
+  "nach süden"
+ ],
+ "exit.mist.west.names": [
+  "westen",
+  "nach westen"
+ ],
+ "exit.mist.down.names": [
+  "runter",
+  "nach unten",
+  "hinunter",
+  "bachabwärts"
+ ],
+ "exit.nugget.north.names": [
+  "norden",
+  "nach norden",
+  "raus",
+  "hinaus"
+ ],
+ "exit.fissure.east.names": [
+  "osten",
+  "nach osten"
+ ],
+ "exit.fissure.west.names": [
+  "westen",
+  "nach westen"
+ ],
+ "exit.westfissure.east.names": [
+  "osten",
+  "nach osten"
+ ],
+ "exit.kinghall.up.names": [
+  "hoch",
+  "nach oben",
+  "hinauf"
+ ],
+ "exit.kinghall.north.names": [
+  "norden",
+  "nach norden"
+ ],
+ "exit.kinghall.south.names": [
+  "süden",
+  "nach süden"
+ ],
+ "exit.silver.south.names": [
+  "süden",
+  "nach süden"
+ ],
+ "exit.silver.north.names": [
+  "norden",
+  "nach norden"
+ ],
+ "exit.jewelry.north.names": [
+  "norden",
+  "nach norden",
+  "raus",
+  "hinaus"
+ ],
+ "exit.y2.south.names": [
+  "süden",
+  "nach süden"
+ ],
+ "exit.y2.plugh.names": [
+  "plugh"
+ ],
+ "flag.fissure:bridge_up": "Eine Kristallbrücke spannt sich jetzt über die Spalte.",
+ "flag.westfissure:bridge_up": "Eine Kristallbrücke spannt sich jetzt über die Spalte.",
+ "say.grate_locked": "Das Gitter ist verschlossen.",
+ "say.fissure_wide": "Die Spalte ist zu breit zum Springen. Es gibt keinen Weg hinüber.",
+ "say.snake_blocks": "An der Schlange kommst du nicht vorbei.",
+ "say.treasures_missing": "Du kannst noch nicht nach Hause: Vier Schätze warten in der Höhle – Gold, Diamanten, Silber und Schmuck.",
+ "say.grate_unlocked": "Das Gitter ist jetzt aufgeschlossen.",
+ "say.bird_flees": "Der Vogel flattert außer Reichweite. Du brauchst etwas, worin du ihn halten kannst.",
+ "say.bird_caught": "Du fängst den Vogel im Weidenkäfig.",
+ "say.snake_driven": "Du öffnest den Käfig. Der kleine Vogel greift die grüne Schlange an und vertreibt sie in einem erstaunlichen Wirbel! Dann fliegt er davon ins Dunkel.",
+ "say.bridge_appears": "Du schwingst den Stab. Eine Kristallbrücke spannt sich jetzt über die Spalte.",
+ "say.dwarf_1": "Ein kleiner Zwerg kam gerade um eine Ecke, sah dich, warf eine kleine Axt nach dir – daneben –, fluchte und rannte davon.",
+ "say.dwarf_2": "Ein kleiner Zwerg lugt hinter einem Felsen hervor, murmelt etwas von Dieben und verschwindet.",
+ "say.dwarf_3": "Irgendwo im Dunkeln lacht ein Zwerg. Das Echo hallt und hallt.",
+ "say.hint_lamp": "Höhlen sind dunkel. Gibt es im Brunnenhaus etwas, das Licht gibt?",
+ "say.hint_lamp_2": "Nimm die Messinglampe im Brunnenhaus.",
+ "say.hint_keys": "Die Schlüssel im Brunnenhaus sehen aus, als passten sie zu etwas.",
+ "say.hint_grate": "Folge dem Bach bachabwärts bis zum Stahlgitter.",
+ "say.hint_grate_2": "Sag am Gitter: benutze die Schlüssel am Gitter.",
+ "say.hint_cage": "Im Pflastergang liegt ein Weidenkäfig. Vielleicht möchte jemand darin wohnen.",
+ "say.hint_bird": "Der kleine Vogel hält in deinen Händen nicht still. Fang ihn im Käfig.",
+ "say.hint_snake": "Eine wilde Schlange versperrt den Weg. Was könnte eine Schlange erschrecken?",
+ "say.hint_snake_2": "Sag in der Halle des Bergkönigs: benutze den Vogel an der Schlange.",
+ "say.hint_rod": "Der schwarze Stab hat einen rostigen Stern am Ende – eine Art Zauberstab.",
+ "say.hint_rod_2": "Sag an der Spalte: benutze den Stab an der Spalte.",
+ "say.hint_nugget": "Südlich der Halle der Nebel gibt es Gold.",
+ "say.hint_diamonds": "Auf der anderen Seite der Spalte funkeln Diamanten.",
+ "say.hint_silver": "Silber liegt nördlich der Halle des Bergkönigs.",
+ "say.hint_jewelry": "Schmuck wartet südlich der Halle des Bergkönigs.",
+ "say.hint_home": "Bring die Schätze ins Brunnenhaus und sag: geh nach Hause.",
+ "say.hint_home_2": "Zauberworte bringen dich direkt ins Brunnenhaus: XYZZY vom Geröllraum, PLUGH von Y2."
+}

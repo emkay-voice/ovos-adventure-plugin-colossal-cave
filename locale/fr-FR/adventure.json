@@ -1,0 +1,476 @@
+{
+ "title": "La caverne colossale",
+ "names": [
+  "la caverne colossale",
+  "caverne colossale",
+  "colossal cave",
+  "la caverne",
+  "l'aventure"
+ ],
+ "about": "Non loin d'ici se trouve la Caverne colossale, où d'autres ont trouvé des fortunes en trésors et en or. La toute première aventure textuelle, de Will Crowther et Don Woods.",
+ "intro": [
+  "Non loin d'ici se trouve la Caverne colossale, où d'autres ont trouvé des fortunes en trésors et en or – mais on raconte que certains de ceux qui y entrent ne reviennent jamais.",
+  "On dit que la magie fonctionne dans la caverne. Trouve les quatre trésors – l'or, les diamants, l'argent et les bijoux – et rapporte-les à la maison du puits. Puis dis : rentre à la maison."
+ ],
+ "win": [
+  "Tu déposes les trésors dans la maison du puits : l'or, les diamants, l'argent et les bijoux. Tout en bas, un nain ronchonne.",
+  "Tu as vaincu la Caverne colossale ! Ta fortune est faite, et tous les aventuriers après toi se souviendront de ton nom."
+ ],
+ "room.road.name": "le bout de la route",
+ "room.road.names": [
+  "route",
+  "bout de la route"
+ ],
+ "room.road.description": "Tu es au bout d'une route, devant un petit bâtiment de briques. Autour de toi, la forêt. Un petit ruisseau sort du bâtiment et descend dans un ravin.",
+ "room.building.name": "la maison du puits",
+ "room.building.names": [
+  "bâtiment",
+  "le bâtiment",
+  "maison du puits",
+  "maison"
+ ],
+ "room.building.description": "Tu es dans un bâtiment, une maison du puits construite sur une grande source.",
+ "room.valley.name": "la vallée",
+ "room.valley.names": [
+  "vallée",
+  "la vallée"
+ ],
+ "room.valley.description": "Tu es dans une vallée de la forêt, près d'un ruisseau qui dévale un lit rocheux.",
+ "room.slit.name": "la fente du lit du ruisseau",
+ "room.slit.names": [
+  "fente",
+  "lit du ruisseau",
+  "ruisseau"
+ ],
+ "room.slit.description": "À tes pieds, toute l'eau du ruisseau s'engouffre dans une fente de cinq centimètres dans la roche. En aval, le lit est de roche nue.",
+ "room.grate.name": "la cuvette",
+ "room.grate.names": [
+  "cuvette",
+  "la cuvette"
+ ],
+ "room.grate.description": "Tu es dans une cuvette de six mètres au sol de terre nue. Dans la terre est scellée une solide grille d'acier, prise dans le béton. Un lit de ruisseau à sec mène dans la cuvette.",
+ "room.belowgrate.name": "la salle sous la grille",
+ "room.belowgrate.names": [
+  "salle"
+ ],
+ "room.belowgrate.description": "Tu es dans une petite salle sous une grille d'acier qui donne sur la surface. Un boyau bas sur des galets mène vers l'ouest.",
+ "room.cobble.name": "le boyau aux galets",
+ "room.cobble.names": [
+  "boyau aux galets",
+  "boyau",
+  "galets"
+ ],
+ "room.cobble.description": "Tu rampes sur des galets dans un passage bas. Il y a une faible lumière au bout est du passage.",
+ "room.debris.name": "la salle des débris",
+ "room.debris.names": [
+  "salle des débris",
+  "débris"
+ ],
+ "room.debris.description": "Tu es dans une salle pleine de débris charriés depuis la surface. Un passage large et bas aux galets est bouché ici par la boue et les débris, mais un canyon malcommode monte vers l'ouest. Dans la boue, quelqu'un a griffonné : MOT MAGIQUE XYZZY.",
+ "room.bird.name": "la salle de l'oiseau",
+ "room.bird.names": [
+  "salle de l'oiseau",
+  "la splendide salle"
+ ],
+ "room.bird.description": "Tu es dans une splendide salle de dix mètres de haut. Les murs sont des rivières figées de pierre orange. Un canyon malcommode et un bon passage sortent à l'est et à l'ouest.",
+ "room.pittop.name": "le bord du petit puits",
+ "room.pittop.names": [
+  "petit puits",
+  "puits",
+  "trou"
+ ],
+ "room.pittop.description": "À tes pieds se trouve un petit puits qui exhale des traces de brume blanche. Un passage vers l'est finit ici, sauf une petite fissure qui continue.",
+ "room.mist.name": "la Salle des Brumes",
+ "room.mist.names": [
+  "salle des brumes",
+  "brume",
+  "la salle"
+ ],
+ "room.mist.description": "Tu es au bout d'une salle immense qui s'étend vers l'ouest à perte de vue. Tout près, un large escalier de pierre descend. La salle est pleine de volutes de brume blanche qui ondulent comme si elles étaient vivantes. Un vent froid monte de l'escalier. Il y a un passage au sud et le haut d'un dôme derrière toi.",
+ "room.nugget.name": "la salle basse",
+ "room.nugget.names": [
+  "salle basse",
+  "salle de l'or"
+ ],
+ "room.nugget.description": "C'est une salle basse avec un mot grossier au mur. Il dit : Tu ne le monteras pas par l'escalier.",
+ "room.fissure.name": "la rive est de la crevasse",
+ "room.fissure.names": [
+  "rive est",
+  "rive"
+ ],
+ "room.fissure.description": "Tu es sur la rive est d'une crevasse qui tranche la salle de part en part. La brume est épaisse ici, et la crevasse est trop large pour sauter.",
+ "room.westfissure.name": "le côté ouest de la crevasse",
+ "room.westfissure.names": [
+  "côté ouest",
+  "l'autre côté"
+ ],
+ "room.westfissure.description": "Tu es du côté ouest de la crevasse, dans la Salle des Brumes.",
+ "room.kinghall.name": "la Salle du Roi de la Montagne",
+ "room.kinghall.names": [
+  "salle du roi de la montagne",
+  "roi de la montagne",
+  "salle du roi"
+ ],
+ "room.kinghall.description": "Tu es dans la Salle du Roi de la Montagne, avec des passages dans toutes les directions.",
+ "room.silver.name": "le passage bas",
+ "room.silver.names": [
+  "passage bas",
+  "passage nord"
+ ],
+ "room.silver.description": "Tu es dans un passage bas nord-sud, près d'un trou dans le sol. Le trou descend vers un passage est-ouest.",
+ "room.jewelry.name": "la salle latérale sud",
+ "room.jewelry.names": [
+  "salle latérale sud",
+  "salle sud"
+ ],
+ "room.jewelry.description": "Tu es dans la salle latérale sud.",
+ "room.y2.name": "Y2",
+ "room.y2.names": [
+  "y2",
+  "la grande salle"
+ ],
+ "room.y2.description": "Tu es dans une grande salle, avec un passage au sud et un mur de roche brisée à l'est. Au centre, un grand Y2 est peint sur un rocher. Une voix caverneuse dit : PLUGH.",
+ "room.home.name": "la maison",
+ "room.home.names": [
+  "à la maison"
+ ],
+ "room.home.description": "À la maison.",
+ "item.lamp.name": "la lampe de laiton",
+ "item.lamp.names": [
+  "lampe",
+  "lampe de laiton",
+  "lanterne"
+ ],
+ "item.lamp.description": "Une lampe de laiton brillante. Elle éclaire l'obscurité partout où tu la portes.",
+ "item.lamp.here": "Il y a une lampe de laiton brillante tout près.",
+ "item.keys.name": "les clés",
+ "item.keys.names": [
+  "clés",
+  "trousseau",
+  "clé"
+ ],
+ "item.keys.description": "Un trousseau de clés tout ce qu'il y a de plus banal.",
+ "item.keys.here": "Il y a des clés par terre.",
+ "item.grate.name": "la grille",
+ "item.grate.names": [
+  "grille",
+  "grille d'acier"
+ ],
+ "item.grate.description": "Une solide grille d'acier prise dans le béton. Elle est fermée à clé.",
+ "item.cage.name": "la cage en osier",
+ "item.cage.names": [
+  "cage",
+  "cage en osier"
+ ],
+ "item.cage.description": "C'est une petite cage en osier.",
+ "item.cage.here": "Une petite cage en osier traîne tout près.",
+ "item.rod.name": "la baguette noire",
+ "item.rod.names": [
+  "baguette",
+  "baguette noire",
+  "étoile"
+ ],
+ "item.rod.description": "C'est une baguette noire d'un mètre, avec une étoile rouillée au bout.",
+ "item.rod.here": "Une baguette noire d'un mètre, avec une étoile rouillée au bout, traîne tout près.",
+ "item.bird.name": "le petit oiseau",
+ "item.bird.names": [
+  "oiseau",
+  "petit oiseau",
+  "l'oiseau"
+ ],
+ "item.bird.description": "Le petit oiseau te chante une chanson dans sa cage.",
+ "item.bird.here": "Un joyeux petit oiseau est là et chante.",
+ "item.snake.name": "le serpent",
+ "item.snake.names": [
+  "serpent",
+  "énorme serpent",
+  "serpent vert"
+ ],
+ "item.snake.description": "À ta place, je ne m'y frotterais pas.",
+ "item.snake.here": "Un énorme serpent vert et féroce barre le passage !",
+ "item.fissure.name": "la crevasse",
+ "item.fissure.names": [
+  "crevasse",
+  "le gouffre",
+  "gouffre"
+ ],
+ "item.fissure.description": "La crevasse est trop large pour sauter. La brume tourbillonne dedans.",
+ "item.nugget.name": "la pépite d'or",
+ "item.nugget.names": [
+  "or",
+  "pépite",
+  "pépite d'or",
+  "l'or"
+ ],
+ "item.nugget.description": "C'est une grosse pépite d'or étincelante !",
+ "item.nugget.here": "Il y a une grosse pépite d'or étincelante ici !",
+ "item.diamonds.name": "les diamants",
+ "item.diamonds.names": [
+  "diamants",
+  "diamant"
+ ],
+ "item.diamonds.description": "Ils ont l'air de la plus belle qualité !",
+ "item.diamonds.here": "Il y a des diamants ici !",
+ "item.silver.name": "les lingots d'argent",
+ "item.silver.names": [
+  "argent",
+  "lingots",
+  "lingots d'argent",
+  "l'argent"
+ ],
+ "item.silver.description": "Ils valent sûrement une fortune !",
+ "item.silver.here": "Il y a des lingots d'argent ici !",
+ "item.jewelry.name": "les bijoux",
+ "item.jewelry.names": [
+  "bijoux",
+  "joyaux"
+ ],
+ "item.jewelry.description": "Ils sont d'une finesse exquise !",
+ "item.jewelry.here": "Il y a des bijoux précieux ici !",
+ "exit.road.in.names": [
+  "est",
+  "vers l'est",
+  "à l'est",
+  "dedans",
+  "à l'intérieur",
+  "entre"
+ ],
+ "exit.road.down.names": [
+  "sud",
+  "vers le sud",
+  "au sud",
+  "en bas",
+  "descends",
+  "en aval"
+ ],
+ "exit.building.out.names": [
+  "ouest",
+  "vers l'ouest",
+  "à l'ouest",
+  "dehors",
+  "sors"
+ ],
+ "exit.building.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.building.plugh.names": [
+  "plugh"
+ ],
+ "exit.building.home.names": [
+  "à la maison",
+  "rentre à la maison"
+ ],
+ "exit.valley.up.names": [
+  "nord",
+  "vers le nord",
+  "au nord",
+  "en haut",
+  "monte"
+ ],
+ "exit.valley.down.names": [
+  "sud",
+  "vers le sud",
+  "au sud",
+  "en bas",
+  "descends",
+  "en aval"
+ ],
+ "exit.slit.up.names": [
+  "nord",
+  "vers le nord",
+  "au nord",
+  "en haut",
+  "monte"
+ ],
+ "exit.slit.down.names": [
+  "sud",
+  "vers le sud",
+  "au sud",
+  "en bas",
+  "descends",
+  "en aval"
+ ],
+ "exit.grate.up.names": [
+  "nord",
+  "vers le nord",
+  "au nord"
+ ],
+ "exit.grate.down.names": [
+  "en bas",
+  "descends",
+  "en aval",
+  "dedans",
+  "à l'intérieur",
+  "entre"
+ ],
+ "exit.belowgrate.up.names": [
+  "en haut",
+  "monte",
+  "dehors",
+  "sors"
+ ],
+ "exit.belowgrate.west.names": [
+  "ouest",
+  "vers l'ouest",
+  "à l'ouest",
+  "dedans",
+  "à l'intérieur",
+  "entre"
+ ],
+ "exit.cobble.east.names": [
+  "est",
+  "vers l'est",
+  "à l'est"
+ ],
+ "exit.cobble.west.names": [
+  "ouest",
+  "vers l'ouest",
+  "à l'ouest"
+ ],
+ "exit.debris.east.names": [
+  "est",
+  "vers l'est",
+  "à l'est"
+ ],
+ "exit.debris.west.names": [
+  "ouest",
+  "vers l'ouest",
+  "à l'ouest",
+  "en haut",
+  "monte"
+ ],
+ "exit.debris.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.bird.east.names": [
+  "est",
+  "vers l'est",
+  "à l'est"
+ ],
+ "exit.bird.west.names": [
+  "ouest",
+  "vers l'ouest",
+  "à l'ouest"
+ ],
+ "exit.pittop.east.names": [
+  "est",
+  "vers l'est",
+  "à l'est"
+ ],
+ "exit.pittop.down.names": [
+  "en bas",
+  "descends",
+  "en aval"
+ ],
+ "exit.mist.up.names": [
+  "en haut",
+  "monte"
+ ],
+ "exit.mist.south.names": [
+  "sud",
+  "vers le sud",
+  "au sud"
+ ],
+ "exit.mist.west.names": [
+  "ouest",
+  "vers l'ouest",
+  "à l'ouest"
+ ],
+ "exit.mist.down.names": [
+  "en bas",
+  "descends",
+  "en aval"
+ ],
+ "exit.nugget.north.names": [
+  "nord",
+  "vers le nord",
+  "au nord",
+  "dehors",
+  "sors"
+ ],
+ "exit.fissure.east.names": [
+  "est",
+  "vers l'est",
+  "à l'est"
+ ],
+ "exit.fissure.west.names": [
+  "ouest",
+  "vers l'ouest",
+  "à l'ouest"
+ ],
+ "exit.westfissure.east.names": [
+  "est",
+  "vers l'est",
+  "à l'est"
+ ],
+ "exit.kinghall.up.names": [
+  "en haut",
+  "monte"
+ ],
+ "exit.kinghall.north.names": [
+  "nord",
+  "vers le nord",
+  "au nord"
+ ],
+ "exit.kinghall.south.names": [
+  "sud",
+  "vers le sud",
+  "au sud"
+ ],
+ "exit.silver.south.names": [
+  "sud",
+  "vers le sud",
+  "au sud"
+ ],
+ "exit.silver.north.names": [
+  "nord",
+  "vers le nord",
+  "au nord"
+ ],
+ "exit.jewelry.north.names": [
+  "nord",
+  "vers le nord",
+  "au nord",
+  "dehors",
+  "sors"
+ ],
+ "exit.y2.south.names": [
+  "sud",
+  "vers le sud",
+  "au sud"
+ ],
+ "exit.y2.plugh.names": [
+  "plugh"
+ ],
+ "flag.fissure:bridge_up": "Un pont de cristal enjambe maintenant la crevasse.",
+ "flag.westfissure:bridge_up": "Un pont de cristal enjambe maintenant la crevasse.",
+ "say.grate_locked": "La grille est fermée à clé.",
+ "say.fissure_wide": "La crevasse est trop large pour sauter. Il n'y a aucun moyen de traverser.",
+ "say.snake_blocks": "Tu ne peux pas passer devant le serpent.",
+ "say.treasures_missing": "Tu ne peux pas encore rentrer : quatre trésors t'attendent dans la caverne – l'or, les diamants, l'argent et les bijoux.",
+ "say.grate_unlocked": "La grille est maintenant ouverte.",
+ "say.bird_flees": "L'oiseau voltige hors de ta portée. Il te faut quelque chose pour le garder.",
+ "say.bird_caught": "Tu attrapes l'oiseau dans la cage en osier.",
+ "say.snake_driven": "Tu ouvres la cage. Le petit oiseau attaque le serpent vert et, dans un tourbillon stupéfiant, le chasse ! Puis il s'envole dans l'obscurité.",
+ "say.bridge_appears": "Tu agites la baguette. Un pont de cristal enjambe maintenant la crevasse.",
+ "say.dwarf_1": "Un petit nain vient de surgir d'un coin, t'a vu, t'a lancé une petite hache – ratée –, a juré et s'est enfui.",
+ "say.dwarf_2": "Un petit nain jette un œil derrière un rocher, marmonne quelque chose sur les voleurs, et disparaît.",
+ "say.dwarf_3": "Quelque part dans le noir, un nain rit. L'écho résonne sans fin.",
+ "say.hint_lamp": "Les cavernes sont sombres. Y a-t-il quelque chose dans la maison du puits qui éclaire ?",
+ "say.hint_lamp_2": "Prends la lampe de laiton dans la maison du puits.",
+ "say.hint_keys": "Les clés de la maison du puits ont l'air d'ouvrir quelque chose.",
+ "say.hint_grate": "Suis le ruisseau vers l'aval, jusqu'à la grille d'acier.",
+ "say.hint_grate_2": "À la grille, dis : utilise les clés sur la grille.",
+ "say.hint_cage": "Il y a une cage en osier dans le boyau aux galets. Quelque chose voudra peut-être y habiter.",
+ "say.hint_bird": "Le petit oiseau ne reste pas tranquille dans tes mains. Attrape-le avec la cage.",
+ "say.hint_snake": "Un serpent féroce barre le passage. Qu'est-ce qui pourrait effrayer un serpent ?",
+ "say.hint_snake_2": "Dans la Salle du Roi de la Montagne, dis : utilise l'oiseau sur le serpent.",
+ "say.hint_rod": "La baguette noire a une étoile rouillée au bout – une sorte de baguette magique.",
+ "say.hint_rod_2": "À la crevasse, dis : utilise la baguette sur la crevasse.",
+ "say.hint_nugget": "Il y a de l'or au sud de la Salle des Brumes.",
+ "say.hint_diamonds": "Des diamants scintillent de l'autre côté de la crevasse.",
+ "say.hint_silver": "De l'argent se trouve au nord de la Salle du Roi de la Montagne.",
+ "say.hint_jewelry": "Des bijoux attendent au sud de la Salle du Roi de la Montagne.",
+ "say.hint_home": "Rapporte les trésors à la maison du puits et dis : rentre à la maison.",
+ "say.hint_home_2": "Des mots magiques t'emmènent directement à la maison du puits : XYZZY depuis la salle des débris, PLUGH depuis Y2."
+}

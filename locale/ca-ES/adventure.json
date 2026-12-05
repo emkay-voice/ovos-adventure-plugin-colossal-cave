@@ -1,0 +1,453 @@
+{
+ "title": "La cova colossal",
+ "names": [
+  "la cova colossal",
+  "cova colossal",
+  "colossal cave",
+  "la cova",
+  "l'aventura"
+ ],
+ "about": "A prop d'aquí hi ha la Cova Colossal, on altres han trobat fortunes en tresors i or. La primeríssima aventura de text, de Will Crowther i Don Woods.",
+ "intro": [
+  "A prop d'aquí hi ha la Cova Colossal, on altres han trobat fortunes en tresors i or, tot i que es diu que alguns dels qui hi entren no es tornen a veure mai més.",
+  "Diuen que a la cova hi funciona la màgia. Troba els quatre tresors – or, diamants, plata i joies – i torna'ls a la casa del pou. Després digues: ves a casa."
+ ],
+ "win": [
+  "Deixes els tresors a la casa del pou: or, diamants, plata i joies. Allà baix, un nan rondina.",
+  "Has conquerit la Cova Colossal! La teva fortuna està feta, i tots els aventurers que vinguin després recordaran el teu nom."
+ ],
+ "room.road.name": "el final del camí",
+ "room.road.names": [
+  "camí",
+  "final del camí"
+ ],
+ "room.road.description": "Ets al final d'un camí, davant d'un petit edifici de maó. Al teu voltant hi ha bosc. Un rierol surt de l'edifici i baixa per un barranc.",
+ "room.building.name": "la casa del pou",
+ "room.building.names": [
+  "edifici",
+  "l'edifici",
+  "casa del pou",
+  "casa"
+ ],
+ "room.building.description": "Ets dins d'un edifici, una casa del pou damunt d'una gran font.",
+ "room.valley.name": "la vall",
+ "room.valley.names": [
+  "vall",
+  "la vall"
+ ],
+ "room.valley.description": "Ets en una vall del bosc, al costat d'un rierol que salta per un llit rocós.",
+ "room.slit.name": "l'escletxa del llit",
+ "room.slit.names": [
+  "escletxa",
+  "llit del rierol",
+  "rierol"
+ ],
+ "room.slit.description": "Als teus peus, tota l'aigua del rierol cau en una escletxa de cinc centímetres a la roca. Més avall, el llit és roca nua.",
+ "room.grate.name": "la clotada",
+ "room.grate.names": [
+  "clotada",
+  "la clotada"
+ ],
+ "room.grate.description": "Ets en una clotada de sis metres amb terra nua al fons. A la terra hi ha una reixa d'acer forta encastada en formigó. Un llit sec porta a la clotada.",
+ "room.belowgrate.name": "la cambra sota la reixa",
+ "room.belowgrate.names": [
+  "cambra"
+ ],
+ "room.belowgrate.description": "Ets en una cambra petita sota una reixa d'acer que dona a la superfície. Un pas baix per sobre de còdols porta cap a l'oest.",
+ "room.cobble.name": "el pas dels còdols",
+ "room.cobble.names": [
+  "pas dels còdols",
+  "pas",
+  "còdols"
+ ],
+ "room.cobble.description": "Vas de quatre grapes per sobre de còdols en un passadís baix. A l'extrem est hi ha una llum tènue.",
+ "room.debris.name": "la sala de les runes",
+ "room.debris.names": [
+  "sala de les runes",
+  "runes"
+ ],
+ "room.debris.description": "Ets en una sala plena de runes arrossegades des de la superfície. Un passadís ample i baix queda aquí tapat de fang i runes, però un canó incòmode puja cap a l'oest. Al fang algú ha gargotejat: PARAULA MÀGICA XYZZY.",
+ "room.bird.name": "la cambra de l'ocell",
+ "room.bird.names": [
+  "cambra de l'ocell",
+  "la cambra esplèndida"
+ ],
+ "room.bird.description": "Ets en una cambra esplèndida de deu metres d'alçada. Les parets són rius glaçats de pedra taronja. Un canó incòmode i un bon passadís surten a l'est i a l'oest.",
+ "room.pittop.name": "la vora del pouet",
+ "room.pittop.names": [
+  "pouet",
+  "pou",
+  "forat"
+ ],
+ "room.pittop.description": "Als teus peus hi ha un pouet que exhala fils de boira blanca. Un passadís cap a l'est s'acaba aquí, llevat d'una petita esquerda que continua.",
+ "room.mist.name": "la Sala de les Boires",
+ "room.mist.names": [
+  "sala de les boires",
+  "boira",
+  "la sala"
+ ],
+ "room.mist.description": "Ets a l'extrem d'una sala immensa que s'estén cap a l'oest fins a perdre's de vista. A prop, una àmplia escala de pedra baixa. La sala és plena de vels de boira blanca que es gronxen com si fossin vius. Un vent fred puja per l'escala. Hi ha un passadís al sud i el capdamunt d'una cúpula al teu darrere.",
+ "room.nugget.name": "la sala baixa",
+ "room.nugget.names": [
+  "sala baixa",
+  "la sala de l'or"
+ ],
+ "room.nugget.description": "És una sala baixa amb una nota barroera a la paret. Diu: No el pujaràs per l'escala.",
+ "room.fissure.name": "la riba est de l'esquerda",
+ "room.fissure.names": [
+  "riba est",
+  "riba"
+ ],
+ "room.fissure.description": "Ets a la riba est d'una esquerda que travessa la sala de banda a banda. La boira és espessa aquí, i l'esquerda és massa ampla per saltar-la.",
+ "room.westfissure.name": "el costat oest de l'esquerda",
+ "room.westfissure.names": [
+  "costat oest",
+  "l'altre costat"
+ ],
+ "room.westfissure.description": "Ets al costat oest de l'esquerda, a la Sala de les Boires.",
+ "room.kinghall.name": "la Sala del Rei de la Muntanya",
+ "room.kinghall.names": [
+  "sala del rei de la muntanya",
+  "rei de la muntanya",
+  "sala del rei"
+ ],
+ "room.kinghall.description": "Ets a la Sala del Rei de la Muntanya, amb passadissos en totes direccions.",
+ "room.silver.name": "el passadís baix",
+ "room.silver.names": [
+  "passadís baix",
+  "passadís nord"
+ ],
+ "room.silver.description": "Ets en un passadís baix de nord a sud, al costat d'un forat a terra. El forat baixa a un passadís d'est a oest.",
+ "room.jewelry.name": "la cambra lateral sud",
+ "room.jewelry.names": [
+  "cambra lateral sud",
+  "cambra sud"
+ ],
+ "room.jewelry.description": "Ets a la cambra lateral sud.",
+ "room.y2.name": "Y2",
+ "room.y2.names": [
+  "y2",
+  "la sala gran"
+ ],
+ "room.y2.description": "Ets en una sala gran, amb un passadís al sud i una paret de roca trencada a l'est. Al centre hi ha una gran Y2 en una roca. Una veu buida diu: PLUGH.",
+ "room.home.name": "casa",
+ "room.home.names": [
+  "casa",
+  "a casa"
+ ],
+ "room.home.description": "Casa.",
+ "item.lamp.name": "el llum de llautó",
+ "item.lamp.names": [
+  "llum",
+  "llum de llautó",
+  "fanal"
+ ],
+ "item.lamp.description": "Un llum de llautó lluent. Il·lumina la foscor allà on el portis.",
+ "item.lamp.here": "Hi ha un llum de llautó lluent a prop.",
+ "item.keys.name": "les claus",
+ "item.keys.names": [
+  "claus",
+  "manoll de claus",
+  "clau"
+ ],
+ "item.keys.description": "És un manoll de claus ben normal.",
+ "item.keys.here": "Hi ha unes claus a terra.",
+ "item.grate.name": "la reixa",
+ "item.grate.names": [
+  "reixa",
+  "reixa d'acer"
+ ],
+ "item.grate.description": "Una reixa d'acer forta encastada en formigó. Està tancada amb clau.",
+ "item.cage.name": "la gàbia de vímet",
+ "item.cage.names": [
+  "gàbia",
+  "gàbia de vímet"
+ ],
+ "item.cage.description": "És una gàbia petita de vímet.",
+ "item.cage.here": "Hi ha una gàbia de vímet abandonada a prop.",
+ "item.rod.name": "la vara negra",
+ "item.rod.names": [
+  "vara",
+  "vara negra",
+  "estrella"
+ ],
+ "item.rod.description": "És una vara negra d'un metre amb una estrella rovellada a la punta.",
+ "item.rod.here": "Hi ha una vara negra d'un metre amb una estrella rovellada a la punta.",
+ "item.bird.name": "l'ocellet",
+ "item.bird.names": [
+  "ocell",
+  "ocellet",
+  "l'ocell"
+ ],
+ "item.bird.description": "L'ocellet et canta des de la gàbia.",
+ "item.bird.here": "Un ocellet alegre és aquí cantant.",
+ "item.snake.name": "la serp",
+ "item.snake.names": [
+  "serp",
+  "serp enorme",
+  "serp verda"
+ ],
+ "item.snake.description": "Jo que tu no m'hi ficaria.",
+ "item.snake.here": "Una serp verda enorme i ferotge barra el pas!",
+ "item.fissure.name": "l'esquerda",
+ "item.fissure.names": [
+  "esquerda",
+  "l'abisme",
+  "abisme"
+ ],
+ "item.fissure.description": "L'esquerda és massa ampla per saltar-la. La boira s'hi arremolina.",
+ "item.nugget.name": "la pepita d'or",
+ "item.nugget.names": [
+  "or",
+  "pepita",
+  "pepita d'or",
+  "l'or"
+ ],
+ "item.nugget.description": "És una gran pepita d'or lluent!",
+ "item.nugget.here": "Aquí hi ha una gran pepita d'or lluent!",
+ "item.diamonds.name": "els diamants",
+ "item.diamonds.names": [
+  "diamants",
+  "diamant"
+ ],
+ "item.diamonds.description": "Semblen de la millor qualitat!",
+ "item.diamonds.here": "Aquí hi ha diamants!",
+ "item.silver.name": "els lingots de plata",
+ "item.silver.names": [
+  "plata",
+  "lingots",
+  "lingots de plata",
+  "la plata"
+ ],
+ "item.silver.description": "Segur que valen una fortuna!",
+ "item.silver.here": "Aquí hi ha lingots de plata!",
+ "item.jewelry.name": "les joies",
+ "item.jewelry.names": [
+  "joies",
+  "joiells"
+ ],
+ "item.jewelry.description": "Són exquisides!",
+ "item.jewelry.here": "Aquí hi ha joies precioses!",
+ "exit.road.in.names": [
+  "est",
+  "cap a l'est",
+  "dins",
+  "endins",
+  "entra"
+ ],
+ "exit.road.down.names": [
+  "sud",
+  "cap al sud",
+  "avall",
+  "baixa",
+  "riu avall"
+ ],
+ "exit.building.out.names": [
+  "oest",
+  "cap a l'oest",
+  "fora",
+  "enfora",
+  "surt"
+ ],
+ "exit.building.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.building.plugh.names": [
+  "plugh"
+ ],
+ "exit.building.home.names": [
+  "a casa",
+  "ves a casa"
+ ],
+ "exit.valley.up.names": [
+  "nord",
+  "cap al nord",
+  "amunt",
+  "puja"
+ ],
+ "exit.valley.down.names": [
+  "sud",
+  "cap al sud",
+  "avall",
+  "baixa",
+  "riu avall"
+ ],
+ "exit.slit.up.names": [
+  "nord",
+  "cap al nord",
+  "amunt",
+  "puja"
+ ],
+ "exit.slit.down.names": [
+  "sud",
+  "cap al sud",
+  "avall",
+  "baixa",
+  "riu avall"
+ ],
+ "exit.grate.up.names": [
+  "nord",
+  "cap al nord"
+ ],
+ "exit.grate.down.names": [
+  "avall",
+  "baixa",
+  "riu avall",
+  "dins",
+  "endins",
+  "entra"
+ ],
+ "exit.belowgrate.up.names": [
+  "amunt",
+  "puja",
+  "fora",
+  "enfora",
+  "surt"
+ ],
+ "exit.belowgrate.west.names": [
+  "oest",
+  "cap a l'oest",
+  "dins",
+  "endins",
+  "entra"
+ ],
+ "exit.cobble.east.names": [
+  "est",
+  "cap a l'est"
+ ],
+ "exit.cobble.west.names": [
+  "oest",
+  "cap a l'oest"
+ ],
+ "exit.debris.east.names": [
+  "est",
+  "cap a l'est"
+ ],
+ "exit.debris.west.names": [
+  "oest",
+  "cap a l'oest",
+  "amunt",
+  "puja"
+ ],
+ "exit.debris.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.bird.east.names": [
+  "est",
+  "cap a l'est"
+ ],
+ "exit.bird.west.names": [
+  "oest",
+  "cap a l'oest"
+ ],
+ "exit.pittop.east.names": [
+  "est",
+  "cap a l'est"
+ ],
+ "exit.pittop.down.names": [
+  "avall",
+  "baixa",
+  "riu avall"
+ ],
+ "exit.mist.up.names": [
+  "amunt",
+  "puja"
+ ],
+ "exit.mist.south.names": [
+  "sud",
+  "cap al sud"
+ ],
+ "exit.mist.west.names": [
+  "oest",
+  "cap a l'oest"
+ ],
+ "exit.mist.down.names": [
+  "avall",
+  "baixa",
+  "riu avall"
+ ],
+ "exit.nugget.north.names": [
+  "nord",
+  "cap al nord",
+  "fora",
+  "enfora",
+  "surt"
+ ],
+ "exit.fissure.east.names": [
+  "est",
+  "cap a l'est"
+ ],
+ "exit.fissure.west.names": [
+  "oest",
+  "cap a l'oest"
+ ],
+ "exit.westfissure.east.names": [
+  "est",
+  "cap a l'est"
+ ],
+ "exit.kinghall.up.names": [
+  "amunt",
+  "puja"
+ ],
+ "exit.kinghall.north.names": [
+  "nord",
+  "cap al nord"
+ ],
+ "exit.kinghall.south.names": [
+  "sud",
+  "cap al sud"
+ ],
+ "exit.silver.south.names": [
+  "sud",
+  "cap al sud"
+ ],
+ "exit.silver.north.names": [
+  "nord",
+  "cap al nord"
+ ],
+ "exit.jewelry.north.names": [
+  "nord",
+  "cap al nord",
+  "fora",
+  "enfora",
+  "surt"
+ ],
+ "exit.y2.south.names": [
+  "sud",
+  "cap al sud"
+ ],
+ "exit.y2.plugh.names": [
+  "plugh"
+ ],
+ "flag.fissure:bridge_up": "Ara un pont de cristall travessa l'esquerda.",
+ "flag.westfissure:bridge_up": "Ara un pont de cristall travessa l'esquerda.",
+ "say.grate_locked": "La reixa està tancada amb clau.",
+ "say.fissure_wide": "L'esquerda és massa ampla per saltar-la. No hi ha manera de travessar.",
+ "say.snake_blocks": "No pots passar per davant de la serp.",
+ "say.treasures_missing": "Encara no pots anar a casa: quatre tresors t'esperen a la cova – or, diamants, plata i joies.",
+ "say.grate_unlocked": "Ara la reixa està oberta.",
+ "say.bird_flees": "L'ocell voleteja fora del teu abast. Necessites alguna cosa on posar-lo.",
+ "say.bird_caught": "Atrapes l'ocell a la gàbia de vímet.",
+ "say.snake_driven": "Obres la gàbia. L'ocellet ataca la serp verda i, en un remolí sorprenent, la fa fugir! Després se'n va volant a les fosques.",
+ "say.bridge_appears": "Agites la vara. Ara un pont de cristall travessa l'esquerda.",
+ "say.dwarf_1": "Un nan petit acaba de girar una cantonada, t'ha vist, t'ha llançat una destraleta – que no t'ha tocat –, ha renegat i ha fugit.",
+ "say.dwarf_2": "Un nan petit treu el cap darrere una roca, murmura alguna cosa sobre lladres i desapareix.",
+ "say.dwarf_3": "En algun lloc de la foscor riu un nan. L'eco ressona una vegada i una altra.",
+ "say.hint_lamp": "Les coves són fosques. Hi ha res a la casa del pou que faci llum?",
+ "say.hint_lamp_2": "Agafa el llum de llautó de la casa del pou.",
+ "say.hint_keys": "Les claus de la casa del pou semblen obrir alguna cosa.",
+ "say.hint_grate": "Segueix el rierol riu avall, fins a la reixa d'acer.",
+ "say.hint_grate_2": "A la reixa, digues: fes servir les claus a la reixa.",
+ "say.hint_cage": "Al pas dels còdols hi ha una gàbia de vímet. Potser alguna cosa hi voldria viure.",
+ "say.hint_bird": "L'ocellet no s'està quiet a les teves mans. Atrapa'l amb la gàbia.",
+ "say.hint_snake": "Una serp ferotge barra el pas. Què podria espantar una serp?",
+ "say.hint_snake_2": "A la Sala del Rei de la Muntanya, digues: fes servir l'ocell a la serp.",
+ "say.hint_rod": "La vara negra té una estrella rovellada a la punta: una mena de vareta màgica.",
+ "say.hint_rod_2": "A l'esquerda, digues: fes servir la vara a l'esquerda.",
+ "say.hint_nugget": "Hi ha or al sud de la Sala de les Boires.",
+ "say.hint_diamonds": "A l'altre costat de l'esquerda brillen diamants.",
+ "say.hint_silver": "La plata és al nord de la Sala del Rei de la Muntanya.",
+ "say.hint_jewelry": "Les joies esperen al sud de la Sala del Rei de la Muntanya.",
+ "say.hint_home": "Porta els tresors a la casa del pou i digues: ves a casa.",
+ "say.hint_home_2": "Les paraules màgiques et porten directe a la casa del pou: XYZZY des de la sala de les runes, PLUGH des de Y2."
+}

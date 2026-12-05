@@ -1,0 +1,471 @@
+{
+ "title": "Colossal Cave",
+ "names": [
+  "colossal cave",
+  "the colossal cave",
+  "colossal cave adventure",
+  "adventure",
+  "the cave"
+ ],
+ "about": "Somewhere nearby is Colossal Cave, where others have found fortunes in treasure and gold. The first text adventure of them all, by Will Crowther and Don Woods.",
+ "intro": [
+  "Somewhere nearby is Colossal Cave, where others have found fortunes in treasure and gold, though it is rumoured that some who enter are never seen again.",
+  "Magic is said to work in the cave. Find the four treasures – gold, diamonds, silver and jewellery – and bring them back to the well house. Then say: go home."
+ ],
+ "win": [
+  "You lay the treasures down in the well house: gold, diamonds, silver and jewellery. Far below, a dwarf grumbles.",
+  "You have conquered Colossal Cave! Your fortune is made, and your name will be remembered by every adventurer who comes after you."
+ ],
+ "room.road.name": "the end of the road",
+ "room.road.names": [
+  "road",
+  "end of road",
+  "the road"
+ ],
+ "room.road.description": "You are standing at the end of a road before a small brick building. Around you is a forest. A small stream flows out of the building and down a gully.",
+ "room.building.name": "the well house",
+ "room.building.names": [
+  "building",
+  "the building",
+  "well house",
+  "the house",
+  "house"
+ ],
+ "room.building.description": "You are inside a building, a well house for a large spring.",
+ "room.valley.name": "the valley",
+ "room.valley.names": [
+  "valley"
+ ],
+ "room.valley.description": "You are in a valley in the forest beside a stream tumbling along a rocky bed.",
+ "room.slit.name": "the slit in the streambed",
+ "room.slit.names": [
+  "slit",
+  "streambed",
+  "the stream"
+ ],
+ "room.slit.description": "At your feet all the water of the stream splashes into a two-inch slit in the rock. Downstream the streambed is bare rock.",
+ "room.grate.name": "the depression",
+ "room.grate.names": [
+  "depression"
+ ],
+ "room.grate.description": "You are in a twenty-foot depression floored with bare dirt. Set into the dirt is a strong steel grate mounted in concrete. A dry streambed leads into the depression.",
+ "room.belowgrate.name": "the chamber below the grate",
+ "room.belowgrate.names": [
+  "chamber"
+ ],
+ "room.belowgrate.description": "You are in a small chamber beneath a steel grate to the surface. A low crawl over cobbles leads inward to the west.",
+ "room.cobble.name": "the cobble crawl",
+ "room.cobble.names": [
+  "cobble crawl",
+  "crawl",
+  "cobbles"
+ ],
+ "room.cobble.description": "You are crawling over cobbles in a low passage. There is a dim light at the east end of the passage.",
+ "room.debris.name": "the debris room",
+ "room.debris.names": [
+  "debris room",
+  "debris"
+ ],
+ "room.debris.description": "You are in a debris room filled with stuff washed in from the surface. A low wide passage with cobbles becomes plugged with mud and debris here, but an awkward canyon leads upward and west. In the mud someone has scrawled: MAGIC WORD XYZZY.",
+ "room.bird.name": "the bird chamber",
+ "room.bird.names": [
+  "bird chamber",
+  "the splendid chamber"
+ ],
+ "room.bird.description": "You are in a splendid chamber thirty feet high. The walls are frozen rivers of orange stone. An awkward canyon and a good passage exit from the east and west sides of the chamber.",
+ "room.pittop.name": "the top of the small pit",
+ "room.pittop.names": [
+  "small pit",
+  "pit",
+  "the pit"
+ ],
+ "room.pittop.description": "At your feet is a small pit breathing traces of white mist. An east passage ends here except for a small crack leading on.",
+ "room.mist.name": "the Hall of Mists",
+ "room.mist.names": [
+  "hall of mists",
+  "mists",
+  "the mist",
+  "the hall"
+ ],
+ "room.mist.description": "You are at one end of a vast hall stretching forward out of sight to the west. Nearby, a wide stone staircase leads downward. The hall is filled with wisps of white mist swaying to and fro almost as if alive. A cold wind blows up the staircase. There is a passage south, and the top of a dome behind you.",
+ "room.nugget.name": "the low room",
+ "room.nugget.names": [
+  "low room",
+  "the nugget room"
+ ],
+ "room.nugget.description": "This is a low room with a crude note on the wall. The note says: You won't get it up the steps.",
+ "room.fissure.name": "the east bank of the fissure",
+ "room.fissure.names": [
+  "east bank",
+  "the bank"
+ ],
+ "room.fissure.description": "You are on the east bank of a fissure slicing clear across the hall. The mist is quite thick here, and the fissure is too wide to jump.",
+ "room.westfissure.name": "the west side of the fissure",
+ "room.westfissure.names": [
+  "west side",
+  "the far side",
+  "far side",
+  "the other side"
+ ],
+ "room.westfissure.description": "You are on the west side of the fissure in the Hall of Mists.",
+ "room.kinghall.name": "the Hall of the Mountain King",
+ "room.kinghall.names": [
+  "hall of the mountain king",
+  "mountain king",
+  "the king's hall"
+ ],
+ "room.kinghall.description": "You are in the Hall of the Mountain King, with passages off in all directions.",
+ "room.silver.name": "the low passage",
+ "room.silver.names": [
+  "low passage",
+  "the north passage"
+ ],
+ "room.silver.description": "You are in a low north-south passage at a hole in the floor. The hole goes down to an east-west passage.",
+ "room.jewelry.name": "the south side chamber",
+ "room.jewelry.names": [
+  "south side chamber",
+  "south chamber"
+ ],
+ "room.jewelry.description": "You are in the south side chamber.",
+ "room.y2.name": "Y2",
+ "room.y2.names": [
+  "y2",
+  "the large room",
+  "large room"
+ ],
+ "room.y2.description": "You are in a large room, with a passage to the south and a wall of broken rock to the east. There is a large Y2 on a rock in the room's centre. A hollow voice says: PLUGH.",
+ "room.home.name": "home",
+ "room.home.names": [
+  "home"
+ ],
+ "room.home.description": "Home.",
+ "item.lamp.name": "the brass lamp",
+ "item.lamp.names": [
+  "lamp",
+  "brass lamp",
+  "lantern",
+  "the lantern"
+ ],
+ "item.lamp.description": "A shiny brass lamp. It lights up the dark wherever you carry it.",
+ "item.lamp.here": "There is a shiny brass lamp nearby.",
+ "item.keys.name": "the keys",
+ "item.keys.names": [
+  "keys",
+  "set of keys",
+  "key"
+ ],
+ "item.keys.description": "It's just a normal-looking set of keys.",
+ "item.keys.here": "There are some keys on the ground here.",
+ "item.grate.name": "the grate",
+ "item.grate.names": [
+  "grate",
+  "steel grate",
+  "the steel grate"
+ ],
+ "item.grate.description": "A strong steel grate, set in concrete. It is locked.",
+ "item.cage.name": "the wicker cage",
+ "item.cage.names": [
+  "cage",
+  "wicker cage",
+  "the cage"
+ ],
+ "item.cage.description": "It's a small wicker cage.",
+ "item.cage.here": "There is a small wicker cage discarded nearby.",
+ "item.rod.name": "the black rod",
+ "item.rod.names": [
+  "rod",
+  "black rod",
+  "the rod",
+  "star"
+ ],
+ "item.rod.description": "It's a three foot black rod with a rusty star on an end.",
+ "item.rod.here": "A three foot black rod with a rusty star on an end lies nearby.",
+ "item.bird.name": "the little bird",
+ "item.bird.names": [
+  "bird",
+  "little bird",
+  "the bird"
+ ],
+ "item.bird.description": "The little bird is singing to you in its cage.",
+ "item.bird.here": "A cheerful little bird is sitting here singing.",
+ "item.snake.name": "the snake",
+ "item.snake.names": [
+  "snake",
+  "huge snake",
+  "the green snake",
+  "serpent"
+ ],
+ "item.snake.description": "I wouldn't mess with it if I were you.",
+ "item.snake.here": "A huge green fierce snake bars the way!",
+ "item.fissure.name": "the fissure",
+ "item.fissure.names": [
+  "fissure",
+  "the chasm",
+  "chasm",
+  "crack"
+ ],
+ "item.fissure.description": "The fissure is too wide to jump. The mist swirls in it.",
+ "item.nugget.name": "the gold nugget",
+ "item.nugget.names": [
+  "gold",
+  "nugget",
+  "gold nugget",
+  "the gold"
+ ],
+ "item.nugget.description": "It's a large sparkling nugget of gold!",
+ "item.nugget.here": "There is a large sparkling nugget of gold here!",
+ "item.diamonds.name": "the diamonds",
+ "item.diamonds.names": [
+  "diamonds",
+  "diamond",
+  "the diamonds"
+ ],
+ "item.diamonds.description": "They look to be of the highest quality!",
+ "item.diamonds.here": "There are diamonds here!",
+ "item.silver.name": "the silver bars",
+ "item.silver.names": [
+  "silver",
+  "bars",
+  "silver bars",
+  "bars of silver"
+ ],
+ "item.silver.description": "They're probably worth a fortune!",
+ "item.silver.here": "There are bars of silver here!",
+ "item.jewelry.name": "the jewellery",
+ "item.jewelry.names": [
+  "jewellery",
+  "jewelry",
+  "jewels",
+  "the jewels"
+ ],
+ "item.jewelry.description": "It's all quite exquisite!",
+ "item.jewelry.here": "There is precious jewellery here!",
+ "exit.road.in.names": [
+  "east",
+  "e",
+  "in",
+  "inside",
+  "enter"
+ ],
+ "exit.road.down.names": [
+  "south",
+  "s",
+  "down",
+  "downward",
+  "downstream"
+ ],
+ "exit.building.out.names": [
+  "west",
+  "w",
+  "out",
+  "outside",
+  "exit"
+ ],
+ "exit.building.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.building.plugh.names": [
+  "plugh"
+ ],
+ "exit.building.home.names": [
+  "home",
+  "go home"
+ ],
+ "exit.valley.up.names": [
+  "north",
+  "n",
+  "up",
+  "upward",
+  "climb"
+ ],
+ "exit.valley.down.names": [
+  "south",
+  "s",
+  "down",
+  "downward",
+  "downstream"
+ ],
+ "exit.slit.up.names": [
+  "north",
+  "n",
+  "up",
+  "upward",
+  "climb"
+ ],
+ "exit.slit.down.names": [
+  "south",
+  "s",
+  "down",
+  "downward",
+  "downstream"
+ ],
+ "exit.grate.up.names": [
+  "north",
+  "n"
+ ],
+ "exit.grate.down.names": [
+  "down",
+  "downward",
+  "downstream",
+  "in",
+  "inside",
+  "enter"
+ ],
+ "exit.belowgrate.up.names": [
+  "up",
+  "upward",
+  "climb",
+  "out",
+  "outside",
+  "exit"
+ ],
+ "exit.belowgrate.west.names": [
+  "west",
+  "w",
+  "in",
+  "inside",
+  "enter"
+ ],
+ "exit.cobble.east.names": [
+  "east",
+  "e"
+ ],
+ "exit.cobble.west.names": [
+  "west",
+  "w"
+ ],
+ "exit.debris.east.names": [
+  "east",
+  "e"
+ ],
+ "exit.debris.west.names": [
+  "west",
+  "w",
+  "up",
+  "upward",
+  "climb"
+ ],
+ "exit.debris.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.bird.east.names": [
+  "east",
+  "e"
+ ],
+ "exit.bird.west.names": [
+  "west",
+  "w"
+ ],
+ "exit.pittop.east.names": [
+  "east",
+  "e"
+ ],
+ "exit.pittop.down.names": [
+  "down",
+  "downward",
+  "downstream"
+ ],
+ "exit.mist.up.names": [
+  "up",
+  "upward",
+  "climb"
+ ],
+ "exit.mist.south.names": [
+  "south",
+  "s"
+ ],
+ "exit.mist.west.names": [
+  "west",
+  "w"
+ ],
+ "exit.mist.down.names": [
+  "down",
+  "downward",
+  "downstream"
+ ],
+ "exit.nugget.north.names": [
+  "north",
+  "n",
+  "out",
+  "outside",
+  "exit"
+ ],
+ "exit.fissure.east.names": [
+  "east",
+  "e"
+ ],
+ "exit.fissure.west.names": [
+  "west",
+  "w"
+ ],
+ "exit.westfissure.east.names": [
+  "east",
+  "e"
+ ],
+ "exit.kinghall.up.names": [
+  "up",
+  "upward",
+  "climb"
+ ],
+ "exit.kinghall.north.names": [
+  "north",
+  "n"
+ ],
+ "exit.kinghall.south.names": [
+  "south",
+  "s"
+ ],
+ "exit.silver.south.names": [
+  "south",
+  "s"
+ ],
+ "exit.silver.north.names": [
+  "north",
+  "n"
+ ],
+ "exit.jewelry.north.names": [
+  "north",
+  "n",
+  "out",
+  "outside",
+  "exit"
+ ],
+ "exit.y2.south.names": [
+  "south",
+  "s"
+ ],
+ "exit.y2.plugh.names": [
+  "plugh"
+ ],
+ "flag.fissure:bridge_up": "A crystal bridge now spans the fissure.",
+ "flag.westfissure:bridge_up": "A crystal bridge now spans the fissure.",
+ "say.grate_locked": "The grate is locked.",
+ "say.fissure_wide": "The fissure is too wide to jump. There is no way across.",
+ "say.snake_blocks": "You can't get by the snake.",
+ "say.treasures_missing": "You can't go home yet: four treasures wait in the cave – gold, diamonds, silver and jewellery.",
+ "say.grate_unlocked": "The grate is now unlocked.",
+ "say.bird_flees": "The bird flutters out of your reach. You need something to keep it in.",
+ "say.bird_caught": "You catch the bird in the wicker cage.",
+ "say.snake_driven": "You open the cage. The little bird attacks the green snake, and in an astounding flurry drives the snake away! Then it flies off into the dark.",
+ "say.bridge_appears": "You wave the rod. A crystal bridge now spans the fissure.",
+ "say.dwarf_1": "A little dwarf just walked around a corner, saw you, threw a little axe at you – which missed – cursed, and ran away.",
+ "say.dwarf_2": "A little dwarf peeks out from behind a rock, mutters something about thieves, and vanishes.",
+ "say.dwarf_3": "Somewhere in the dark, a dwarf laughs. The sound echoes on and on.",
+ "say.hint_lamp": "Caves are dark. Is there anything in the well house that gives light?",
+ "say.hint_lamp_2": "Take the brass lamp in the well house.",
+ "say.hint_keys": "The keys in the well house look like they fit something.",
+ "say.hint_grate": "Follow the stream downstream, to the steel grate.",
+ "say.hint_grate_2": "At the grate, say: use the keys on the grate.",
+ "say.hint_cage": "There's a wicker cage in the cobble crawl. Something might want to live in it.",
+ "say.hint_bird": "The little bird won't sit still in your hands. Catch it in the cage.",
+ "say.hint_snake": "A fierce snake bars the way. What could frighten a snake?",
+ "say.hint_snake_2": "In the Hall of the Mountain King, say: use the bird on the snake.",
+ "say.hint_rod": "The black rod has a rusty star on its end – a magic sort of rod.",
+ "say.hint_rod_2": "At the fissure, say: use the rod on the fissure.",
+ "say.hint_nugget": "There is gold south of the Hall of Mists.",
+ "say.hint_diamonds": "Diamonds glitter on the far side of the fissure.",
+ "say.hint_silver": "Silver lies north of the Hall of the Mountain King.",
+ "say.hint_jewelry": "Jewellery waits south of the Hall of the Mountain King.",
+ "say.hint_home": "Take the treasures to the well house and say: go home.",
+ "say.hint_home_2": "Magic words take you straight to the well house: XYZZY from the debris room, PLUGH from Y2."
+}

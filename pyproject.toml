@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-adventure-plugin-colossal-cave"
+version = "0.1.0a1"
+description = "Colossal Cave: the first text adventure of them all, by Will Crowther and Don Woods, as a voice adventure for ovos-skill-adventure - with pictures and music. Made for Emkay."
+readme = "README.md"
+license = {text = "BSD-2-Clause"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "plugin", "adventure", "interactive-fiction", "game", "colossal-cave", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: BSD License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest", "ovos-skill-adventure @ git+https://github.com/emkay-voice/ovos-skill-adventure"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave"
+Issues = "https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-colossal-cave/main/icon.png"
+
+[project.entry-points."ovos.adventure"]
+colossal-cave = "ovos_adventure_plugin_colossal_cave:folder"
+
+[tool.setuptools]
+packages = ["ovos_adventure_plugin_colossal_cave"]
+
+[tool.setuptools.package-dir]
+ovos_adventure_plugin_colossal_cave = ""
+
+[tool.setuptools.package-data]
+ovos_adventure_plugin_colossal_cave = ["adventure.json", "locale/**/*", "pictures/*.svg", "*.png", "*.svg"]

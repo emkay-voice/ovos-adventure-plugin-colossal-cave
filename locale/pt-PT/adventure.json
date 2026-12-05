@@ -1,0 +1,469 @@
+{
+ "title": "A caverna colossal",
+ "names": [
+  "a caverna colossal",
+  "caverna colossal",
+  "colossal cave",
+  "a caverna",
+  "a aventura"
+ ],
+ "about": "Perto daqui fica a Caverna Colossal, onde outros encontraram fortunas em tesouros e ouro. A primeiríssima aventura de texto, de Will Crowther e Don Woods.",
+ "intro": [
+  "Perto daqui fica a Caverna Colossal, onde outros encontraram fortunas em tesouros e ouro – embora se diga que alguns dos que entram nunca mais são vistos.",
+  "Dizem que a magia funciona na caverna. Encontra os quatro tesouros – ouro, diamantes, prata e joias – e leva-os de volta à casa do poço. Depois diz: vai para casa."
+ ],
+ "win": [
+  "Deixas os tesouros na casa do poço: ouro, diamantes, prata e joias. Lá em baixo, um anão resmunga.",
+  "Conquistaste a Caverna Colossal! A tua fortuna está feita, e todos os aventureiros depois de ti vão lembrar o teu nome."
+ ],
+ "room.road.name": "o fim da estrada",
+ "room.road.names": [
+  "estrada",
+  "fim da estrada"
+ ],
+ "room.road.description": "Estás no fim de uma estrada, diante de um pequeno edifício de tijolo. À tua volta há floresta. Um ribeiro sai do edifício e desce por uma ravina.",
+ "room.building.name": "a casa do poço",
+ "room.building.names": [
+  "edifício",
+  "o edifício",
+  "casa do poço",
+  "casa"
+ ],
+ "room.building.description": "Estás dentro de um edifício, uma casa do poço sobre uma grande nascente.",
+ "room.valley.name": "o vale",
+ "room.valley.names": [
+  "vale",
+  "o vale"
+ ],
+ "room.valley.description": "Estás num vale da floresta, junto a um ribeiro que salta por um leito rochoso.",
+ "room.slit.name": "a fenda do leito",
+ "room.slit.names": [
+  "fenda",
+  "leito do ribeiro",
+  "ribeiro"
+ ],
+ "room.slit.description": "Aos teus pés, toda a água do ribeiro cai numa fenda de cinco centímetros na rocha. Mais abaixo, o leito é rocha nua.",
+ "room.grate.name": "a depressão",
+ "room.grate.names": [
+  "depressão",
+  "a depressão"
+ ],
+ "room.grate.description": "Estás numa depressão de seis metros com chão de terra. Na terra há uma forte grade de aço presa no betão. Um leito seco leva à depressão.",
+ "room.belowgrate.name": "a câmara sob a grade",
+ "room.belowgrate.names": [
+  "câmara"
+ ],
+ "room.belowgrate.description": "Estás numa pequena câmara sob uma grade de aço que dá para a superfície. Uma passagem baixa sobre seixos leva para oeste.",
+ "room.cobble.name": "a passagem dos seixos",
+ "room.cobble.names": [
+  "passagem dos seixos",
+  "passagem",
+  "seixos"
+ ],
+ "room.cobble.description": "Rastejas sobre seixos numa passagem baixa. Há uma luz fraca no extremo este.",
+ "room.debris.name": "a sala dos escombros",
+ "room.debris.names": [
+  "sala dos escombros",
+  "escombros"
+ ],
+ "room.debris.description": "Estás numa sala cheia de escombros trazidos da superfície. Uma passagem larga e baixa está entupida de lama e escombros, mas um desfiladeiro difícil sobe para oeste. Na lama alguém rabiscou: PALAVRA MÁGICA XYZZY.",
+ "room.bird.name": "a câmara do pássaro",
+ "room.bird.names": [
+  "câmara do pássaro",
+  "a câmara esplêndida"
+ ],
+ "room.bird.description": "Uma câmara esplêndida de dez metros de altura. As paredes são rios congelados de pedra laranja. Um desfiladeiro difícil e uma boa passagem saem a este e a oeste.",
+ "room.pittop.name": "a beira do poço pequeno",
+ "room.pittop.names": [
+  "poço pequeno",
+  "poço",
+  "buraco"
+ ],
+ "room.pittop.description": "Aos teus pés há um poço pequeno que exala fios de névoa branca. Uma passagem para este termina aqui, exceto uma pequena racha que continua.",
+ "room.mist.name": "o Salão das Névoas",
+ "room.mist.names": [
+  "salão das névoas",
+  "névoa",
+  "o salão"
+ ],
+ "room.mist.description": "Estás numa ponta de um salão imenso que se estende para oeste até se perder de vista. Perto, uma larga escada de pedra desce. O salão está cheio de véus de névoa branca que baloiçam como se estivessem vivos. Um vento frio sobe pela escada. Há uma passagem a sul e o topo de uma cúpula atrás de ti.",
+ "room.nugget.name": "a sala baixa",
+ "room.nugget.names": [
+  "sala baixa",
+  "a sala do ouro"
+ ],
+ "room.nugget.description": "É uma sala baixa com um bilhete grosseiro na parede. Diz: Não vais levar isso escada acima.",
+ "room.fissure.name": "a margem este da fenda",
+ "room.fissure.names": [
+  "margem este",
+  "margem"
+ ],
+ "room.fissure.description": "Estás na margem este de uma fenda que atravessa o salão de lado a lado. A névoa é espessa aqui, e a fenda é demasiado larga para saltar.",
+ "room.westfissure.name": "o lado oeste da fenda",
+ "room.westfissure.names": [
+  "lado oeste",
+  "o outro lado"
+ ],
+ "room.westfissure.description": "Estás no lado oeste da fenda, no Salão das Névoas.",
+ "room.kinghall.name": "o Salão do Rei da Montanha",
+ "room.kinghall.names": [
+  "salão do rei da montanha",
+  "rei da montanha",
+  "salão do rei"
+ ],
+ "room.kinghall.description": "Estás no Salão do Rei da Montanha, com passagens em todas as direções.",
+ "room.silver.name": "a passagem baixa",
+ "room.silver.names": [
+  "passagem baixa",
+  "passagem norte"
+ ],
+ "room.silver.description": "Estás numa passagem baixa norte-sul, junto a um buraco no chão. O buraco desce para uma passagem este-oeste.",
+ "room.jewelry.name": "a câmara lateral sul",
+ "room.jewelry.names": [
+  "câmara lateral sul",
+  "câmara sul"
+ ],
+ "room.jewelry.description": "Estás na câmara lateral sul.",
+ "room.y2.name": "Y2",
+ "room.y2.names": [
+  "y2",
+  "a sala grande"
+ ],
+ "room.y2.description": "Estás numa sala grande, com uma passagem a sul e uma parede de rocha partida a este. No centro há um grande Y2 numa rocha. Uma voz cavernosa diz: PLUGH.",
+ "room.home.name": "casa",
+ "room.home.names": [
+  "casa",
+  "para casa"
+ ],
+ "room.home.description": "Casa.",
+ "item.lamp.name": "a lâmpada de latão",
+ "item.lamp.names": [
+  "lâmpada",
+  "lâmpada de latão",
+  "lanterna"
+ ],
+ "item.lamp.description": "Uma lâmpada de latão brilhante. Ilumina a escuridão para onde quer que a leves.",
+ "item.lamp.here": "Há uma lâmpada de latão brilhante por perto.",
+ "item.keys.name": "as chaves",
+ "item.keys.names": [
+  "chaves",
+  "molho de chaves",
+  "chave"
+ ],
+ "item.keys.description": "É um molho de chaves comum.",
+ "item.keys.here": "Há algumas chaves no chão.",
+ "item.grate.name": "a grade",
+ "item.grate.names": [
+  "grade",
+  "grade de aço"
+ ],
+ "item.grate.description": "Uma forte grade de aço presa no betão. Está trancada.",
+ "item.cage.name": "a gaiola de vime",
+ "item.cage.names": [
+  "gaiola",
+  "gaiola de vime"
+ ],
+ "item.cage.description": "É uma pequena gaiola de vime.",
+ "item.cage.here": "Há uma pequena gaiola de vime largada por perto.",
+ "item.rod.name": "a vara preta",
+ "item.rod.names": [
+  "vara",
+  "vara preta",
+  "estrela"
+ ],
+ "item.rod.description": "É uma vara preta de um metro com uma estrela enferrujada numa ponta.",
+ "item.rod.here": "Há uma vara preta de um metro com uma estrela enferrujada numa ponta.",
+ "item.bird.name": "o passarinho",
+ "item.bird.names": [
+  "pássaro",
+  "passarinho",
+  "o pássaro"
+ ],
+ "item.bird.description": "O passarinho canta para ti na gaiola.",
+ "item.bird.here": "Um passarinho alegre está aqui a cantar.",
+ "item.snake.name": "a cobra",
+ "item.snake.names": [
+  "cobra",
+  "cobra enorme",
+  "cobra verde",
+  "serpente"
+ ],
+ "item.snake.description": "Se fosse a ti, não me metia com ela.",
+ "item.snake.here": "Uma enorme cobra verde e feroz bloqueia o caminho!",
+ "item.fissure.name": "a fenda",
+ "item.fissure.names": [
+  "fenda",
+  "o abismo",
+  "abismo"
+ ],
+ "item.fissure.description": "A fenda é demasiado larga para saltar. A névoa rodopia nela.",
+ "item.nugget.name": "a pepita de ouro",
+ "item.nugget.names": [
+  "ouro",
+  "pepita",
+  "pepita de ouro",
+  "o ouro"
+ ],
+ "item.nugget.description": "É uma grande pepita de ouro brilhante!",
+ "item.nugget.here": "Há uma grande pepita de ouro brilhante aqui!",
+ "item.diamonds.name": "os diamantes",
+ "item.diamonds.names": [
+  "diamantes",
+  "diamante"
+ ],
+ "item.diamonds.description": "Parecem da melhor qualidade!",
+ "item.diamonds.here": "Há diamantes aqui!",
+ "item.silver.name": "as barras de prata",
+ "item.silver.names": [
+  "prata",
+  "barras",
+  "barras de prata",
+  "a prata"
+ ],
+ "item.silver.description": "Devem valer uma fortuna!",
+ "item.silver.here": "Há barras de prata aqui!",
+ "item.jewelry.name": "as joias",
+ "item.jewelry.names": [
+  "joias",
+  "as joias"
+ ],
+ "item.jewelry.description": "São requintadas!",
+ "item.jewelry.here": "Há joias preciosas aqui!",
+ "exit.road.in.names": [
+  "este",
+  "para este",
+  "para leste",
+  "para dentro",
+  "entra"
+ ],
+ "exit.road.down.names": [
+  "sul",
+  "para sul",
+  "para o sul",
+  "para baixo",
+  "desce"
+ ],
+ "exit.building.out.names": [
+  "oeste",
+  "para oeste",
+  "para o oeste",
+  "para fora",
+  "sai"
+ ],
+ "exit.building.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.building.plugh.names": [
+  "plugh"
+ ],
+ "exit.building.home.names": [
+  "para casa",
+  "vai para casa"
+ ],
+ "exit.valley.up.names": [
+  "norte",
+  "para norte",
+  "para o norte",
+  "para cima",
+  "sobe"
+ ],
+ "exit.valley.down.names": [
+  "sul",
+  "para sul",
+  "para o sul",
+  "para baixo",
+  "desce"
+ ],
+ "exit.slit.up.names": [
+  "norte",
+  "para norte",
+  "para o norte",
+  "para cima",
+  "sobe"
+ ],
+ "exit.slit.down.names": [
+  "sul",
+  "para sul",
+  "para o sul",
+  "para baixo",
+  "desce"
+ ],
+ "exit.grate.up.names": [
+  "norte",
+  "para norte",
+  "para o norte"
+ ],
+ "exit.grate.down.names": [
+  "para baixo",
+  "desce",
+  "para dentro",
+  "entra"
+ ],
+ "exit.belowgrate.up.names": [
+  "para cima",
+  "sobe",
+  "para fora",
+  "sai"
+ ],
+ "exit.belowgrate.west.names": [
+  "oeste",
+  "para oeste",
+  "para o oeste",
+  "para dentro",
+  "entra"
+ ],
+ "exit.cobble.east.names": [
+  "este",
+  "para este",
+  "para leste"
+ ],
+ "exit.cobble.west.names": [
+  "oeste",
+  "para oeste",
+  "para o oeste"
+ ],
+ "exit.debris.east.names": [
+  "este",
+  "para este",
+  "para leste"
+ ],
+ "exit.debris.west.names": [
+  "oeste",
+  "para oeste",
+  "para o oeste",
+  "para cima",
+  "sobe"
+ ],
+ "exit.debris.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.bird.east.names": [
+  "este",
+  "para este",
+  "para leste"
+ ],
+ "exit.bird.west.names": [
+  "oeste",
+  "para oeste",
+  "para o oeste"
+ ],
+ "exit.pittop.east.names": [
+  "este",
+  "para este",
+  "para leste"
+ ],
+ "exit.pittop.down.names": [
+  "para baixo",
+  "desce"
+ ],
+ "exit.mist.up.names": [
+  "para cima",
+  "sobe"
+ ],
+ "exit.mist.south.names": [
+  "sul",
+  "para sul",
+  "para o sul"
+ ],
+ "exit.mist.west.names": [
+  "oeste",
+  "para oeste",
+  "para o oeste"
+ ],
+ "exit.mist.down.names": [
+  "para baixo",
+  "desce"
+ ],
+ "exit.nugget.north.names": [
+  "norte",
+  "para norte",
+  "para o norte",
+  "para fora",
+  "sai"
+ ],
+ "exit.fissure.east.names": [
+  "este",
+  "para este",
+  "para leste"
+ ],
+ "exit.fissure.west.names": [
+  "oeste",
+  "para oeste",
+  "para o oeste"
+ ],
+ "exit.westfissure.east.names": [
+  "este",
+  "para este",
+  "para leste"
+ ],
+ "exit.kinghall.up.names": [
+  "para cima",
+  "sobe"
+ ],
+ "exit.kinghall.north.names": [
+  "norte",
+  "para norte",
+  "para o norte"
+ ],
+ "exit.kinghall.south.names": [
+  "sul",
+  "para sul",
+  "para o sul"
+ ],
+ "exit.silver.south.names": [
+  "sul",
+  "para sul",
+  "para o sul"
+ ],
+ "exit.silver.north.names": [
+  "norte",
+  "para norte",
+  "para o norte"
+ ],
+ "exit.jewelry.north.names": [
+  "norte",
+  "para norte",
+  "para o norte",
+  "para fora",
+  "sai"
+ ],
+ "exit.y2.south.names": [
+  "sul",
+  "para sul",
+  "para o sul"
+ ],
+ "exit.y2.plugh.names": [
+  "plugh"
+ ],
+ "flag.fissure:bridge_up": "Agora uma ponte de cristal atravessa a fenda.",
+ "flag.westfissure:bridge_up": "Agora uma ponte de cristal atravessa a fenda.",
+ "say.grate_locked": "A grade está trancada.",
+ "say.fissure_wide": "A fenda é demasiado larga para saltar. Não há forma de atravessar.",
+ "say.snake_blocks": "Não consegues passar pela cobra.",
+ "say.treasures_missing": "Ainda não podes ir para casa: quatro tesouros esperam na caverna – ouro, diamantes, prata e joias.",
+ "say.grate_unlocked": "Agora a grade está destrancada.",
+ "say.bird_flees": "O pássaro esvoaça fora do teu alcance. Precisas de algo para o guardar.",
+ "say.bird_caught": "Apanhas o pássaro na gaiola de vime.",
+ "say.snake_driven": "Abres a gaiola. O passarinho ataca a cobra verde e, num remoinho espantoso, afugenta-a! Depois voa para a escuridão.",
+ "say.bridge_appears": "Agitas a vara. Agora uma ponte de cristal atravessa a fenda.",
+ "say.dwarf_1": "Um anãozinho acabou de virar uma esquina, viu-te, atirou-te um machadinho – que falhou –, praguejou e fugiu.",
+ "say.dwarf_2": "Um anãozinho espreita por trás de uma rocha, murmura algo sobre ladrões e desaparece.",
+ "say.dwarf_3": "Algures na escuridão, um anão ri. O eco ressoa sem parar.",
+ "say.hint_lamp": "As cavernas são escuras. Há algo na casa do poço que dê luz?",
+ "say.hint_lamp_2": "Apanha a lâmpada de latão na casa do poço.",
+ "say.hint_keys": "As chaves da casa do poço parecem abrir alguma coisa.",
+ "say.hint_grate": "Segue o ribeiro para baixo, até à grade de aço.",
+ "say.hint_grate_2": "Na grade, diz: usa as chaves na grade.",
+ "say.hint_cage": "Há uma gaiola de vime na passagem dos seixos. Algo pode querer viver nela.",
+ "say.hint_bird": "O passarinho não fica quieto nas tuas mãos. Apanha-o com a gaiola.",
+ "say.hint_snake": "Uma cobra feroz bloqueia o caminho. O que poderia assustar uma cobra?",
+ "say.hint_snake_2": "No Salão do Rei da Montanha, diz: usa o pássaro na cobra.",
+ "say.hint_rod": "A vara preta tem uma estrela enferrujada na ponta – uma espécie de varinha mágica.",
+ "say.hint_rod_2": "Na fenda, diz: usa a vara na fenda.",
+ "say.hint_nugget": "Há ouro a sul do Salão das Névoas.",
+ "say.hint_diamonds": "Do outro lado da fenda brilham diamantes.",
+ "say.hint_silver": "A prata fica a norte do Salão do Rei da Montanha.",
+ "say.hint_jewelry": "As joias esperam a sul do Salão do Rei da Montanha.",
+ "say.hint_home": "Leva os tesouros para a casa do poço e diz: vai para casa.",
+ "say.hint_home_2": "Palavras mágicas levam-te direto à casa do poço: XYZZY da sala dos escombros, PLUGH de Y2."
+}

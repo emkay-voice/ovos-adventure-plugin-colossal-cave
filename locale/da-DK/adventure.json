@@ -1,0 +1,445 @@
+{
+ "title": "Den kolossale grotte",
+ "names": [
+  "den kolossale grotte",
+  "kolossale grotte",
+  "colossal cave",
+  "grotten",
+  "eventyret"
+ ],
+ "about": "Et sted i nærheden ligger Den kolossale grotte, hvor andre har fundet formuer i skatte og guld. Det allerførste teksteventyr, af Will Crowther og Don Woods.",
+ "intro": [
+  "Et sted i nærheden ligger Den kolossale grotte, hvor andre har fundet formuer i skatte og guld – men rygtet siger, at nogle, der går derind, aldrig ses igen.",
+  "Der skulle virke magi i grotten. Find de fire skatte – guld, diamanter, sølv og smykker – og bring dem tilbage til brøndhuset. Sig så: gå hjem."
+ ],
+ "win": [
+  "Du lægger skattene i brøndhuset: guld, diamanter, sølv og smykker. Langt nede brokker en dværg sig.",
+  "Du har erobret Den kolossale grotte! Din lykke er gjort, og dit navn vil blive husket af alle eventyrere, der kommer efter dig."
+ ],
+ "room.road.name": "vejens ende",
+ "room.road.names": [
+  "vejen",
+  "vejens ende"
+ ],
+ "room.road.description": "Du står for enden af en vej foran en lille murstensbygning. Omkring dig er der skov. En lille bæk løber ud af bygningen og ned i en kløft.",
+ "room.building.name": "brøndhuset",
+ "room.building.names": [
+  "bygningen",
+  "brøndhuset",
+  "huset"
+ ],
+ "room.building.description": "Du er inde i en bygning, et brøndhus over en stor kilde.",
+ "room.valley.name": "dalen",
+ "room.valley.names": [
+  "dalen"
+ ],
+ "room.valley.description": "Du er i en dal i skoven ved siden af en bæk, der tumler hen over et klippefyldt leje.",
+ "room.slit.name": "sprækken i bækkelejet",
+ "room.slit.names": [
+  "sprækken",
+  "bækkelejet",
+  "bækken"
+ ],
+ "room.slit.description": "Ved dine fødder plasker al bækkens vand ned i en fem centimeter bred sprække i klippen. Længere nede er bækkelejet bar klippe.",
+ "room.grate.name": "sænkningen",
+ "room.grate.names": [
+  "sænkningen"
+ ],
+ "room.grate.description": "Du er i en seks meter dyb sænkning med bar jord i bunden. I jorden sidder et kraftigt stålgitter støbt fast i beton. Et tørt bækkeleje fører ned i sænkningen.",
+ "room.belowgrate.name": "kammeret under gitteret",
+ "room.belowgrate.names": [
+  "kammeret"
+ ],
+ "room.belowgrate.description": "Du er i et lille kammer under et stålgitter op til overfladen. En lav gang over brosten fører indad mod vest.",
+ "room.cobble.name": "brostensgangen",
+ "room.cobble.names": [
+  "brostensgangen",
+  "gangen",
+  "brostenene"
+ ],
+ "room.cobble.description": "Du kravler hen over brosten i en lav gang. Der er et svagt lys i gangens østlige ende.",
+ "room.debris.name": "affaldsrummet",
+ "room.debris.names": [
+  "affaldsrummet",
+  "affaldet"
+ ],
+ "room.debris.description": "Du er i et rum fuldt af affald, der er skyllet ind fra overfladen. En lav, bred gang med brosten er tilstoppet af mudder og affald her, men en akavet kløft fører op og mod vest. I mudderet har nogen skrevet: MAGISK ORD XYZZY.",
+ "room.bird.name": "fuglekammeret",
+ "room.bird.names": [
+  "fuglekammeret",
+  "det prægtige kammer"
+ ],
+ "room.bird.description": "Du er i et prægtigt kammer ti meter højt. Væggene er frosne floder af orange sten. En akavet kløft og en god gang fører ud til øst og vest.",
+ "room.pittop.name": "toppen af den lille brønd",
+ "room.pittop.names": [
+  "den lille brønd",
+  "brønden",
+  "hullet"
+ ],
+ "room.pittop.description": "Ved dine fødder er der et lille hul, som ånder spor af hvid tåge. En gang mod øst ender her, bortset fra en lille revne, der fører videre.",
+ "room.mist.name": "Tågernes hal",
+ "room.mist.names": [
+  "tågernes hal",
+  "tågen",
+  "hallen"
+ ],
+ "room.mist.description": "Du står for enden af en enorm hal, der strækker sig mod vest, så langt øjet rækker. Tæt ved fører en bred stentrappe nedad. Hallen er fuld af hvide tågeslør, der svajer frem og tilbage, næsten som om de var levende. En kold vind blæser op ad trappen. Der er en gang mod syd og toppen af en kuppel bag dig.",
+ "room.nugget.name": "det lave rum",
+ "room.nugget.names": [
+  "det lave rum",
+  "guldrummet"
+ ],
+ "room.nugget.description": "Dette er et lavt rum med en grov seddel på væggen. Der står: Den får du ikke op ad trappen.",
+ "room.fissure.name": "kløftens østbred",
+ "room.fissure.names": [
+  "østbredden",
+  "bredden"
+ ],
+ "room.fissure.description": "Du er på østbredden af en kløft, der skærer tværs gennem hallen. Tågen er tæt her, og kløften er for bred til at springe over.",
+ "room.westfissure.name": "kløftens vestside",
+ "room.westfissure.names": [
+  "vestsiden",
+  "den anden side"
+ ],
+ "room.westfissure.description": "Du er på vestsiden af kløften i Tågernes hal.",
+ "room.kinghall.name": "Bjergkongens hal",
+ "room.kinghall.names": [
+  "bjergkongens hal",
+  "bjergkongen",
+  "kongens hal"
+ ],
+ "room.kinghall.description": "Du er i Bjergkongens hal, med gange i alle retninger.",
+ "room.silver.name": "den lave gang",
+ "room.silver.names": [
+  "den lave gang",
+  "nordgangen"
+ ],
+ "room.silver.description": "Du er i en lav nord-syd-gang ved et hul i gulvet. Hullet fører ned til en øst-vest-gang.",
+ "room.jewelry.name": "det sydlige sidekammer",
+ "room.jewelry.names": [
+  "det sydlige sidekammer",
+  "sydkammeret"
+ ],
+ "room.jewelry.description": "Du er i det sydlige sidekammer.",
+ "room.y2.name": "Y2",
+ "room.y2.names": [
+  "y2",
+  "det store rum"
+ ],
+ "room.y2.description": "Du er i et stort rum med en gang mod syd og en mur af knust sten mod øst. Midt i rummet står der Y2 på en sten. En hul stemme siger: PLUGH.",
+ "room.home.name": "hjem",
+ "room.home.names": [
+  "hjem"
+ ],
+ "room.home.description": "Hjem.",
+ "item.lamp.name": "messinglampen",
+ "item.lamp.names": [
+  "lampen",
+  "messinglampen",
+  "lygten"
+ ],
+ "item.lamp.description": "En skinnende messinglampe. Den lyser mørket op, hvor du end bærer den.",
+ "item.lamp.here": "Der er en skinnende messinglampe i nærheden.",
+ "item.keys.name": "nøglerne",
+ "item.keys.names": [
+  "nøglerne",
+  "nøglebundtet",
+  "nøglen"
+ ],
+ "item.keys.description": "Bare et helt almindeligt nøglebundt.",
+ "item.keys.here": "Der ligger nogle nøgler på jorden her.",
+ "item.grate.name": "gitteret",
+ "item.grate.names": [
+  "gitteret",
+  "stålgitteret"
+ ],
+ "item.grate.description": "Et kraftigt stålgitter, støbt fast i beton. Det er låst.",
+ "item.cage.name": "kurveburet",
+ "item.cage.names": [
+  "buret",
+  "kurveburet"
+ ],
+ "item.cage.description": "Det er et lille bur af flettede vidjer.",
+ "item.cage.here": "Der ligger et lille kurvebur smidt i nærheden.",
+ "item.rod.name": "den sorte stav",
+ "item.rod.names": [
+  "staven",
+  "den sorte stav",
+  "stjernen"
+ ],
+ "item.rod.description": "Det er en meterlang sort stav med en rusten stjerne i den ene ende.",
+ "item.rod.here": "En meterlang sort stav med en rusten stjerne i den ene ende ligger i nærheden.",
+ "item.bird.name": "den lille fugl",
+ "item.bird.names": [
+  "fuglen",
+  "den lille fugl"
+ ],
+ "item.bird.description": "Den lille fugl synger for dig i sit bur.",
+ "item.bird.here": "En munter lille fugl sidder her og synger.",
+ "item.snake.name": "slangen",
+ "item.snake.names": [
+  "slangen",
+  "den store slange",
+  "den grønne slange"
+ ],
+ "item.snake.description": "Jeg ville ikke lege med den, hvis jeg var dig.",
+ "item.snake.here": "En kæmpe grøn, vild slange spærrer vejen!",
+ "item.fissure.name": "kløften",
+ "item.fissure.names": [
+  "kløften",
+  "afgrunden",
+  "revnen"
+ ],
+ "item.fissure.description": "Kløften er for bred til at springe over. Tågen hvirvler i den.",
+ "item.nugget.name": "guldklumpen",
+ "item.nugget.names": [
+  "guldet",
+  "guldklumpen",
+  "klumpen"
+ ],
+ "item.nugget.description": "Det er en stor, funklende guldklump!",
+ "item.nugget.here": "Der ligger en stor, funklende guldklump her!",
+ "item.diamonds.name": "diamanterne",
+ "item.diamonds.names": [
+  "diamanterne",
+  "diamanter"
+ ],
+ "item.diamonds.description": "De ser ud til at være af den fineste kvalitet!",
+ "item.diamonds.here": "Der ligger diamanter her!",
+ "item.silver.name": "sølvbarrerne",
+ "item.silver.names": [
+  "sølvet",
+  "barrerne",
+  "sølvbarrerne"
+ ],
+ "item.silver.description": "De er sikkert en formue værd!",
+ "item.silver.here": "Der ligger sølvbarrer her!",
+ "item.jewelry.name": "smykkerne",
+ "item.jewelry.names": [
+  "smykkerne",
+  "juvelerne"
+ ],
+ "item.jewelry.description": "De er aldeles udsøgte!",
+ "item.jewelry.here": "Der ligger kostbare smykker her!",
+ "exit.road.in.names": [
+  "øst",
+  "mod øst",
+  "ind",
+  "indenfor"
+ ],
+ "exit.road.down.names": [
+  "syd",
+  "mod syd",
+  "ned",
+  "nedad",
+  "ned ad bækken"
+ ],
+ "exit.building.out.names": [
+  "vest",
+  "mod vest",
+  "ud",
+  "udenfor"
+ ],
+ "exit.building.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.building.plugh.names": [
+  "plugh"
+ ],
+ "exit.building.home.names": [
+  "hjem",
+  "gå hjem"
+ ],
+ "exit.valley.up.names": [
+  "nord",
+  "mod nord",
+  "op",
+  "opad",
+  "klatre op"
+ ],
+ "exit.valley.down.names": [
+  "syd",
+  "mod syd",
+  "ned",
+  "nedad",
+  "ned ad bækken"
+ ],
+ "exit.slit.up.names": [
+  "nord",
+  "mod nord",
+  "op",
+  "opad",
+  "klatre op"
+ ],
+ "exit.slit.down.names": [
+  "syd",
+  "mod syd",
+  "ned",
+  "nedad",
+  "ned ad bækken"
+ ],
+ "exit.grate.up.names": [
+  "nord",
+  "mod nord"
+ ],
+ "exit.grate.down.names": [
+  "ned",
+  "nedad",
+  "ned ad bækken",
+  "ind",
+  "indenfor"
+ ],
+ "exit.belowgrate.up.names": [
+  "op",
+  "opad",
+  "klatre op",
+  "ud",
+  "udenfor"
+ ],
+ "exit.belowgrate.west.names": [
+  "vest",
+  "mod vest",
+  "ind",
+  "indenfor"
+ ],
+ "exit.cobble.east.names": [
+  "øst",
+  "mod øst"
+ ],
+ "exit.cobble.west.names": [
+  "vest",
+  "mod vest"
+ ],
+ "exit.debris.east.names": [
+  "øst",
+  "mod øst"
+ ],
+ "exit.debris.west.names": [
+  "vest",
+  "mod vest",
+  "op",
+  "opad",
+  "klatre op"
+ ],
+ "exit.debris.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.bird.east.names": [
+  "øst",
+  "mod øst"
+ ],
+ "exit.bird.west.names": [
+  "vest",
+  "mod vest"
+ ],
+ "exit.pittop.east.names": [
+  "øst",
+  "mod øst"
+ ],
+ "exit.pittop.down.names": [
+  "ned",
+  "nedad",
+  "ned ad bækken"
+ ],
+ "exit.mist.up.names": [
+  "op",
+  "opad",
+  "klatre op"
+ ],
+ "exit.mist.south.names": [
+  "syd",
+  "mod syd"
+ ],
+ "exit.mist.west.names": [
+  "vest",
+  "mod vest"
+ ],
+ "exit.mist.down.names": [
+  "ned",
+  "nedad",
+  "ned ad bækken"
+ ],
+ "exit.nugget.north.names": [
+  "nord",
+  "mod nord",
+  "ud",
+  "udenfor"
+ ],
+ "exit.fissure.east.names": [
+  "øst",
+  "mod øst"
+ ],
+ "exit.fissure.west.names": [
+  "vest",
+  "mod vest"
+ ],
+ "exit.westfissure.east.names": [
+  "øst",
+  "mod øst"
+ ],
+ "exit.kinghall.up.names": [
+  "op",
+  "opad",
+  "klatre op"
+ ],
+ "exit.kinghall.north.names": [
+  "nord",
+  "mod nord"
+ ],
+ "exit.kinghall.south.names": [
+  "syd",
+  "mod syd"
+ ],
+ "exit.silver.south.names": [
+  "syd",
+  "mod syd"
+ ],
+ "exit.silver.north.names": [
+  "nord",
+  "mod nord"
+ ],
+ "exit.jewelry.north.names": [
+  "nord",
+  "mod nord",
+  "ud",
+  "udenfor"
+ ],
+ "exit.y2.south.names": [
+  "syd",
+  "mod syd"
+ ],
+ "exit.y2.plugh.names": [
+  "plugh"
+ ],
+ "flag.fissure:bridge_up": "En krystalbro spænder nu over kløften.",
+ "flag.westfissure:bridge_up": "En krystalbro spænder nu over kløften.",
+ "say.grate_locked": "Gitteret er låst.",
+ "say.fissure_wide": "Kløften er for bred til at springe over. Der er ingen vej over.",
+ "say.snake_blocks": "Du kan ikke komme forbi slangen.",
+ "say.treasures_missing": "Du kan ikke gå hjem endnu: fire skatte venter i grotten – guld, diamanter, sølv og smykker.",
+ "say.grate_unlocked": "Gitteret er nu låst op.",
+ "say.bird_flees": "Fuglen flagrer uden for din rækkevidde. Du skal have noget at holde den i.",
+ "say.bird_caught": "Du fanger fuglen i kurveburet.",
+ "say.snake_driven": "Du åbner buret. Den lille fugl angriber den grønne slange og jager den i en forbløffende hvirvel af fjer på flugt! Så flyver den ud i mørket.",
+ "say.bridge_appears": "Du svinger staven. En krystalbro spænder nu over kløften.",
+ "say.dwarf_1": "En lille dværg kom lige rundt om et hjørne, så dig, kastede en lille økse efter dig – som ramte ved siden af – bandede og løb sin vej.",
+ "say.dwarf_2": "En lille dværg kigger frem bag en sten, mumler noget om tyve og forsvinder.",
+ "say.dwarf_3": "Et sted i mørket ler en dværg. Lyden giver genlyd igen og igen.",
+ "say.hint_lamp": "Grotter er mørke. Er der noget i brøndhuset, der giver lys?",
+ "say.hint_lamp_2": "Tag messinglampen i brøndhuset.",
+ "say.hint_keys": "Nøglerne i brøndhuset ser ud til at passe til noget.",
+ "say.hint_grate": "Følg bækken nedad, til stålgitteret.",
+ "say.hint_grate_2": "Ved gitteret, sig: brug nøglerne på gitteret.",
+ "say.hint_cage": "Der er et kurvebur i brostensgangen. Noget kunne have lyst til at bo i det.",
+ "say.hint_bird": "Den lille fugl vil ikke sidde stille i dine hænder. Fang den i buret.",
+ "say.hint_snake": "En vild slange spærrer vejen. Hvad kunne skræmme en slange?",
+ "say.hint_snake_2": "I Bjergkongens hal, sig: brug fuglen på slangen.",
+ "say.hint_rod": "Den sorte stav har en rusten stjerne i enden – en slags tryllestav.",
+ "say.hint_rod_2": "Ved kløften, sig: brug staven på kløften.",
+ "say.hint_nugget": "Der er guld syd for Tågernes hal.",
+ "say.hint_diamonds": "Diamanter funkler på den anden side af kløften.",
+ "say.hint_silver": "Sølv ligger nord for Bjergkongens hal.",
+ "say.hint_jewelry": "Smykker venter syd for Bjergkongens hal.",
+ "say.hint_home": "Bring skattene til brøndhuset og sig: gå hjem.",
+ "say.hint_home_2": "Magiske ord bringer dig lige til brøndhuset: XYZZY fra affaldsrummet, PLUGH fra Y2."
+}

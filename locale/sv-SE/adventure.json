@@ -1,0 +1,445 @@
+{
+ "title": "Den kolossala grottan",
+ "names": [
+  "den kolossala grottan",
+  "kolossala grottan",
+  "colossal cave",
+  "grottan",
+  "äventyret"
+ ],
+ "about": "Någonstans i närheten ligger Den kolossala grottan, där andra har hittat förmögenheter i skatter och guld. Det allra första textäventyret, av Will Crowther och Don Woods.",
+ "intro": [
+  "Någonstans i närheten ligger Den kolossala grottan, där andra har hittat förmögenheter i skatter och guld – men det sägs att en del som går in aldrig syns till igen.",
+  "Det sägs att magi fungerar i grottan. Hitta de fyra skatterna – guld, diamanter, silver och smycken – och ta med dem tillbaka till brunnshuset. Säg sedan: gå hem."
+ ],
+ "win": [
+  "Du lägger ner skatterna i brunnshuset: guld, diamanter, silver och smycken. Långt där nere muttrar en dvärg.",
+  "Du har erövrat Den kolossala grottan! Din lycka är gjord, och ditt namn kommer att minnas av alla äventyrare som kommer efter dig."
+ ],
+ "room.road.name": "vägens slut",
+ "room.road.names": [
+  "vägen",
+  "vägens slut"
+ ],
+ "room.road.description": "Du står vid slutet av en väg framför en liten tegelbyggnad. Runt omkring dig är det skog. En liten bäck rinner ut ur byggnaden och ner i en ravin.",
+ "room.building.name": "brunnshuset",
+ "room.building.names": [
+  "byggnaden",
+  "brunnshuset",
+  "huset"
+ ],
+ "room.building.description": "Du är inne i en byggnad, ett brunnshus över en stor källa.",
+ "room.valley.name": "dalen",
+ "room.valley.names": [
+  "dalen"
+ ],
+ "room.valley.description": "Du är i en dal i skogen bredvid en bäck som forsar fram över en stenig bädd.",
+ "room.slit.name": "springan i bäckfåran",
+ "room.slit.names": [
+  "springan",
+  "bäckfåran",
+  "bäcken"
+ ],
+ "room.slit.description": "Vid dina fötter forsar allt bäckens vatten ner i en fem centimeter bred springa i berget. Längre ner är bäckfåran bar sten.",
+ "room.grate.name": "sänkan",
+ "room.grate.names": [
+  "sänkan"
+ ],
+ "room.grate.description": "Du är i en sex meter djup sänka med bar jord i botten. I jorden sitter ett kraftigt stålgaller ingjutet i betong. En torr bäckfåra leder ner i sänkan.",
+ "room.belowgrate.name": "kammaren under gallret",
+ "room.belowgrate.names": [
+  "kammaren"
+ ],
+ "room.belowgrate.description": "Du är i en liten kammare under ett stålgaller upp till ytan. En låg gång över kullerstenar leder inåt mot väster.",
+ "room.cobble.name": "kullerstensgången",
+ "room.cobble.names": [
+  "kullerstensgången",
+  "gången",
+  "kullerstenarna"
+ ],
+ "room.cobble.description": "Du kryper över kullerstenar i en låg gång. Det finns ett svagt ljus i gångens östra ände.",
+ "room.debris.name": "skräprummet",
+ "room.debris.names": [
+  "skräprummet",
+  "skräpet"
+ ],
+ "room.debris.description": "Du är i ett rum fullt av skräp som sköljts in från ytan. En låg, bred gång med kullersten är igenproppad av lera och skräp här, men en besvärlig ravin leder uppåt och västerut. I leran har någon klottrat: MAGISKT ORD XYZZY.",
+ "room.bird.name": "fågelkammaren",
+ "room.bird.names": [
+  "fågelkammaren",
+  "den praktfulla kammaren"
+ ],
+ "room.bird.description": "Du är i en praktfull kammare tio meter hög. Väggarna är frusna floder av orange sten. En besvärlig ravin och en bra gång leder ut åt öster och väster.",
+ "room.pittop.name": "toppen av den lilla gropen",
+ "room.pittop.names": [
+  "den lilla gropen",
+  "gropen",
+  "hålet"
+ ],
+ "room.pittop.description": "Vid dina fötter finns en liten grop som andas spår av vit dimma. En gång österut slutar här, bortsett från en liten spricka som leder vidare.",
+ "room.mist.name": "Dimmornas sal",
+ "room.mist.names": [
+  "dimmornas sal",
+  "dimman",
+  "salen"
+ ],
+ "room.mist.description": "Du står i ena änden av en väldig sal som sträcker sig västerut så långt ögat når. Nära dig leder en bred stentrappa nedåt. Salen är fylld av vita dimslöjor som svajar fram och tillbaka, nästan som om de levde. En kall vind blåser upp för trappan. Det finns en gång söderut och toppen av en kupol bakom dig.",
+ "room.nugget.name": "det låga rummet",
+ "room.nugget.names": [
+  "det låga rummet",
+  "guldrummet"
+ ],
+ "room.nugget.description": "Det här är ett lågt rum med en grov lapp på väggen. Det står: Den får du inte upp för trappan.",
+ "room.fissure.name": "klyftans östra kant",
+ "room.fissure.names": [
+  "östra kanten",
+  "kanten"
+ ],
+ "room.fissure.description": "Du är på den östra kanten av en klyfta som skär tvärs genom salen. Dimman är tät här, och klyftan är för bred för att hoppa över.",
+ "room.westfissure.name": "klyftans västra sida",
+ "room.westfissure.names": [
+  "västra sidan",
+  "andra sidan"
+ ],
+ "room.westfissure.description": "Du är på den västra sidan av klyftan i Dimmornas sal.",
+ "room.kinghall.name": "Bergakungens sal",
+ "room.kinghall.names": [
+  "bergakungens sal",
+  "bergakungen",
+  "kungens sal"
+ ],
+ "room.kinghall.description": "Du är i Bergakungens sal, med gångar åt alla håll.",
+ "room.silver.name": "den låga gången",
+ "room.silver.names": [
+  "den låga gången",
+  "norra gången"
+ ],
+ "room.silver.description": "Du är i en låg nord-sydlig gång vid ett hål i golvet. Hålet leder ner till en öst-västlig gång.",
+ "room.jewelry.name": "den södra sidokammaren",
+ "room.jewelry.names": [
+  "den södra sidokammaren",
+  "södra kammaren"
+ ],
+ "room.jewelry.description": "Du är i den södra sidokammaren.",
+ "room.y2.name": "Y2",
+ "room.y2.names": [
+  "y2",
+  "det stora rummet"
+ ],
+ "room.y2.description": "Du är i ett stort rum med en gång söderut och en vägg av krossad sten österut. Mitt i rummet står det Y2 på en sten. En ihålig röst säger: PLUGH.",
+ "room.home.name": "hem",
+ "room.home.names": [
+  "hem"
+ ],
+ "room.home.description": "Hem.",
+ "item.lamp.name": "mässingslampan",
+ "item.lamp.names": [
+  "lampan",
+  "mässingslampan",
+  "lyktan"
+ ],
+ "item.lamp.description": "En blank mässingslampa. Den lyser upp mörkret var du än bär den.",
+ "item.lamp.here": "Det finns en blank mässingslampa i närheten.",
+ "item.keys.name": "nycklarna",
+ "item.keys.names": [
+  "nycklarna",
+  "nyckelknippan",
+  "nyckeln"
+ ],
+ "item.keys.description": "Bara en helt vanlig nyckelknippa.",
+ "item.keys.here": "Det ligger några nycklar på marken här.",
+ "item.grate.name": "gallret",
+ "item.grate.names": [
+  "gallret",
+  "stålgallret"
+ ],
+ "item.grate.description": "Ett kraftigt stålgaller, ingjutet i betong. Det är låst.",
+ "item.cage.name": "korgburen",
+ "item.cage.names": [
+  "buren",
+  "korgburen"
+ ],
+ "item.cage.description": "Det är en liten flätad bur.",
+ "item.cage.here": "Det ligger en liten korgbur slängd i närheten.",
+ "item.rod.name": "den svarta staven",
+ "item.rod.names": [
+  "staven",
+  "den svarta staven",
+  "stjärnan"
+ ],
+ "item.rod.description": "Det är en meterlång svart stav med en rostig stjärna i ena änden.",
+ "item.rod.here": "En meterlång svart stav med en rostig stjärna i ena änden ligger i närheten.",
+ "item.bird.name": "den lilla fågeln",
+ "item.bird.names": [
+  "fågeln",
+  "den lilla fågeln"
+ ],
+ "item.bird.description": "Den lilla fågeln sjunger för dig i sin bur.",
+ "item.bird.here": "En glad liten fågel sitter här och sjunger.",
+ "item.snake.name": "ormen",
+ "item.snake.names": [
+  "ormen",
+  "den stora ormen",
+  "den gröna ormen"
+ ],
+ "item.snake.description": "Jag skulle inte bråka med den om jag var du.",
+ "item.snake.here": "En jättelik grön, vild orm spärrar vägen!",
+ "item.fissure.name": "klyftan",
+ "item.fissure.names": [
+  "klyftan",
+  "avgrunden",
+  "sprickan"
+ ],
+ "item.fissure.description": "Klyftan är för bred för att hoppa över. Dimman virvlar i den.",
+ "item.nugget.name": "guldklimpen",
+ "item.nugget.names": [
+  "guldet",
+  "guldklimpen",
+  "klimpen"
+ ],
+ "item.nugget.description": "Det är en stor, gnistrande guldklimp!",
+ "item.nugget.here": "Det ligger en stor, gnistrande guldklimp här!",
+ "item.diamonds.name": "diamanterna",
+ "item.diamonds.names": [
+  "diamanterna",
+  "diamanter"
+ ],
+ "item.diamonds.description": "De verkar vara av högsta kvalitet!",
+ "item.diamonds.here": "Det ligger diamanter här!",
+ "item.silver.name": "silvertackorna",
+ "item.silver.names": [
+  "silvret",
+  "tackorna",
+  "silvertackorna"
+ ],
+ "item.silver.description": "De är säkert värda en förmögenhet!",
+ "item.silver.here": "Det ligger silvertackor här!",
+ "item.jewelry.name": "smyckena",
+ "item.jewelry.names": [
+  "smyckena",
+  "juvelerna"
+ ],
+ "item.jewelry.description": "De är alldeles utsökta!",
+ "item.jewelry.here": "Det ligger dyrbara smycken här!",
+ "exit.road.in.names": [
+  "öster",
+  "österut",
+  "in",
+  "inomhus"
+ ],
+ "exit.road.down.names": [
+  "söder",
+  "söderut",
+  "ner",
+  "nedåt",
+  "nedströms"
+ ],
+ "exit.building.out.names": [
+  "väster",
+  "västerut",
+  "ut",
+  "utomhus"
+ ],
+ "exit.building.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.building.plugh.names": [
+  "plugh"
+ ],
+ "exit.building.home.names": [
+  "hem",
+  "gå hem"
+ ],
+ "exit.valley.up.names": [
+  "norr",
+  "norrut",
+  "upp",
+  "uppåt",
+  "klättra upp"
+ ],
+ "exit.valley.down.names": [
+  "söder",
+  "söderut",
+  "ner",
+  "nedåt",
+  "nedströms"
+ ],
+ "exit.slit.up.names": [
+  "norr",
+  "norrut",
+  "upp",
+  "uppåt",
+  "klättra upp"
+ ],
+ "exit.slit.down.names": [
+  "söder",
+  "söderut",
+  "ner",
+  "nedåt",
+  "nedströms"
+ ],
+ "exit.grate.up.names": [
+  "norr",
+  "norrut"
+ ],
+ "exit.grate.down.names": [
+  "ner",
+  "nedåt",
+  "nedströms",
+  "in",
+  "inomhus"
+ ],
+ "exit.belowgrate.up.names": [
+  "upp",
+  "uppåt",
+  "klättra upp",
+  "ut",
+  "utomhus"
+ ],
+ "exit.belowgrate.west.names": [
+  "väster",
+  "västerut",
+  "in",
+  "inomhus"
+ ],
+ "exit.cobble.east.names": [
+  "öster",
+  "österut"
+ ],
+ "exit.cobble.west.names": [
+  "väster",
+  "västerut"
+ ],
+ "exit.debris.east.names": [
+  "öster",
+  "österut"
+ ],
+ "exit.debris.west.names": [
+  "väster",
+  "västerut",
+  "upp",
+  "uppåt",
+  "klättra upp"
+ ],
+ "exit.debris.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.bird.east.names": [
+  "öster",
+  "österut"
+ ],
+ "exit.bird.west.names": [
+  "väster",
+  "västerut"
+ ],
+ "exit.pittop.east.names": [
+  "öster",
+  "österut"
+ ],
+ "exit.pittop.down.names": [
+  "ner",
+  "nedåt",
+  "nedströms"
+ ],
+ "exit.mist.up.names": [
+  "upp",
+  "uppåt",
+  "klättra upp"
+ ],
+ "exit.mist.south.names": [
+  "söder",
+  "söderut"
+ ],
+ "exit.mist.west.names": [
+  "väster",
+  "västerut"
+ ],
+ "exit.mist.down.names": [
+  "ner",
+  "nedåt",
+  "nedströms"
+ ],
+ "exit.nugget.north.names": [
+  "norr",
+  "norrut",
+  "ut",
+  "utomhus"
+ ],
+ "exit.fissure.east.names": [
+  "öster",
+  "österut"
+ ],
+ "exit.fissure.west.names": [
+  "väster",
+  "västerut"
+ ],
+ "exit.westfissure.east.names": [
+  "öster",
+  "österut"
+ ],
+ "exit.kinghall.up.names": [
+  "upp",
+  "uppåt",
+  "klättra upp"
+ ],
+ "exit.kinghall.north.names": [
+  "norr",
+  "norrut"
+ ],
+ "exit.kinghall.south.names": [
+  "söder",
+  "söderut"
+ ],
+ "exit.silver.south.names": [
+  "söder",
+  "söderut"
+ ],
+ "exit.silver.north.names": [
+  "norr",
+  "norrut"
+ ],
+ "exit.jewelry.north.names": [
+  "norr",
+  "norrut",
+  "ut",
+  "utomhus"
+ ],
+ "exit.y2.south.names": [
+  "söder",
+  "söderut"
+ ],
+ "exit.y2.plugh.names": [
+  "plugh"
+ ],
+ "flag.fissure:bridge_up": "En kristallbro spänner nu över klyftan.",
+ "flag.westfissure:bridge_up": "En kristallbro spänner nu över klyftan.",
+ "say.grate_locked": "Gallret är låst.",
+ "say.fissure_wide": "Klyftan är för bred för att hoppa över. Det finns ingen väg över.",
+ "say.snake_blocks": "Du kan inte ta dig förbi ormen.",
+ "say.treasures_missing": "Du kan inte gå hem än: fyra skatter väntar i grottan – guld, diamanter, silver och smycken.",
+ "say.grate_unlocked": "Gallret är nu upplåst.",
+ "say.bird_flees": "Fågeln fladdrar utom räckhåll. Du behöver något att hålla den i.",
+ "say.bird_caught": "Du fångar fågeln i korgburen.",
+ "say.snake_driven": "Du öppnar buren. Den lilla fågeln anfaller den gröna ormen och jagar i en häpnadsväckande virvel bort den! Sedan flyger den ut i mörkret.",
+ "say.bridge_appears": "Du viftar med staven. En kristallbro spänner nu över klyftan.",
+ "say.dwarf_1": "En liten dvärg kom precis runt ett hörn, såg dig, kastade en liten yxa mot dig – som missade – svor och sprang iväg.",
+ "say.dwarf_2": "En liten dvärg tittar fram bakom en sten, muttrar något om tjuvar och försvinner.",
+ "say.dwarf_3": "Någonstans i mörkret skrattar en dvärg. Ljudet ekar om och om igen.",
+ "say.hint_lamp": "Grottor är mörka. Finns det något i brunnshuset som ger ljus?",
+ "say.hint_lamp_2": "Ta mässingslampan i brunnshuset.",
+ "say.hint_keys": "Nycklarna i brunnshuset ser ut att passa till något.",
+ "say.hint_grate": "Följ bäcken nedströms, till stålgallret.",
+ "say.hint_grate_2": "Vid gallret, säg: använd nycklarna på gallret.",
+ "say.hint_cage": "Det finns en korgbur i kullerstensgången. Något kanske vill bo i den.",
+ "say.hint_bird": "Den lilla fågeln vill inte sitta still i dina händer. Fånga den i buren.",
+ "say.hint_snake": "En vild orm spärrar vägen. Vad skulle kunna skrämma en orm?",
+ "say.hint_snake_2": "I Bergakungens sal, säg: använd fågeln på ormen.",
+ "say.hint_rod": "Den svarta staven har en rostig stjärna i änden – en sorts trollstav.",
+ "say.hint_rod_2": "Vid klyftan, säg: använd staven på klyftan.",
+ "say.hint_nugget": "Det finns guld söder om Dimmornas sal.",
+ "say.hint_diamonds": "Diamanter gnistrar på andra sidan klyftan.",
+ "say.hint_silver": "Silver ligger norr om Bergakungens sal.",
+ "say.hint_jewelry": "Smycken väntar söder om Bergakungens sal.",
+ "say.hint_home": "Ta skatterna till brunnshuset och säg: gå hem.",
+ "say.hint_home_2": "Magiska ord tar dig direkt till brunnshuset: XYZZY från skräprummet, PLUGH från Y2."
+}

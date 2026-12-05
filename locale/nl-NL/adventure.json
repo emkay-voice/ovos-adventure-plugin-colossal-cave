@@ -1,0 +1,443 @@
+{
+ "title": "De kolossale grot",
+ "names": [
+  "de kolossale grot",
+  "kolossale grot",
+  "colossal cave",
+  "de grot",
+  "het avontuur"
+ ],
+ "about": "Ergens in de buurt ligt de Kolossale Grot, waar anderen fortuinen aan schatten en goud hebben gevonden. Het allereerste tekstavontuur, van Will Crowther en Don Woods.",
+ "intro": [
+  "Ergens in de buurt ligt de Kolossale Grot, waar anderen fortuinen aan schatten en goud hebben gevonden – al gaat het gerucht dat sommigen die erin gaan nooit meer worden gezien.",
+  "Er zou magie werken in de grot. Vind de vier schatten – goud, diamanten, zilver en sieraden – en breng ze terug naar het bronhuis. Zeg dan: ga naar huis."
+ ],
+ "win": [
+  "Je legt de schatten neer in het bronhuis: goud, diamanten, zilver en sieraden. Ver beneden moppert een dwerg.",
+  "Je hebt de Kolossale Grot overwonnen! Je fortuin is gemaakt, en elke avonturier na jou zal je naam onthouden."
+ ],
+ "room.road.name": "het einde van de weg",
+ "room.road.names": [
+  "weg",
+  "einde van de weg"
+ ],
+ "room.road.description": "Je staat aan het einde van een weg voor een klein bakstenen gebouw. Om je heen is bos. Een beekje stroomt uit het gebouw en een geul in.",
+ "room.building.name": "het bronhuis",
+ "room.building.names": [
+  "gebouw",
+  "het gebouw",
+  "bronhuis",
+  "huis"
+ ],
+ "room.building.description": "Je bent in een gebouw, een bronhuis boven een grote bron.",
+ "room.valley.name": "het dal",
+ "room.valley.names": [
+  "dal",
+  "het dal"
+ ],
+ "room.valley.description": "Je bent in een dal in het bos naast een beek die over een rotsige bedding dartelt.",
+ "room.slit.name": "de spleet in de bedding",
+ "room.slit.names": [
+  "spleet",
+  "bedding",
+  "beek"
+ ],
+ "room.slit.description": "Aan je voeten klatert al het water van de beek in een vijf centimeter brede spleet in de rots. Stroomafwaarts is de bedding kale rots.",
+ "room.grate.name": "de kuil",
+ "room.grate.names": [
+  "kuil",
+  "de kuil"
+ ],
+ "room.grate.description": "Je bent in een zes meter diepe kuil met kale aarde op de bodem. In de aarde zit een stevig stalen rooster in beton. Een droge bedding loopt de kuil in.",
+ "room.belowgrate.name": "de kamer onder het rooster",
+ "room.belowgrate.names": [
+  "kamer"
+ ],
+ "room.belowgrate.description": "Je bent in een kleine kamer onder een stalen rooster naar de oppervlakte. Een lage kruipgang over keien leidt naar binnen, naar het westen.",
+ "room.cobble.name": "de keienkruipgang",
+ "room.cobble.names": [
+  "keienkruipgang",
+  "kruipgang",
+  "keien"
+ ],
+ "room.cobble.description": "Je kruipt over keien in een lage gang. Aan de oostkant van de gang is een zwak licht.",
+ "room.debris.name": "de puinkamer",
+ "room.debris.names": [
+  "puinkamer",
+  "puin"
+ ],
+ "room.debris.description": "Je bent in een kamer vol puin dat van de oppervlakte is binnengespoeld. Een lage, brede gang met keien raakt hier verstopt met modder en puin, maar een lastige kloof leidt omhoog en naar het westen. In de modder heeft iemand gekrabbeld: TOVERWOORD XYZZY.",
+ "room.bird.name": "de vogelkamer",
+ "room.bird.names": [
+  "vogelkamer",
+  "de prachtige kamer"
+ ],
+ "room.bird.description": "Je bent in een prachtige kamer van tien meter hoog. De wanden zijn bevroren rivieren van oranje steen. Een lastige kloof en een goede gang lopen naar het oosten en westen.",
+ "room.pittop.name": "de rand van de kleine put",
+ "room.pittop.names": [
+  "kleine put",
+  "put",
+  "gat"
+ ],
+ "room.pittop.description": "Aan je voeten is een kleine put die sliertjes witte mist uitademt. Een gang naar het oosten eindigt hier, op een smalle scheur na die verder leidt.",
+ "room.mist.name": "de Hal der Nevelen",
+ "room.mist.names": [
+  "hal der nevelen",
+  "nevel",
+  "hal"
+ ],
+ "room.mist.description": "Je staat aan het eind van een enorme hal die zich naar het westen uitstrekt zover het oog reikt. Vlakbij leidt een brede stenen trap naar beneden. De hal is vol witte nevelslierten die heen en weer wiegen, bijna alsof ze leven. Een koude wind waait de trap op. Er is een gang naar het zuiden en de top van een koepel achter je.",
+ "room.nugget.name": "de lage kamer",
+ "room.nugget.names": [
+  "lage kamer",
+  "goudkamer"
+ ],
+ "room.nugget.description": "Dit is een lage kamer met een ruw briefje aan de muur. Er staat: Die krijg je de trap niet op.",
+ "room.fissure.name": "de oostoever van de kloof",
+ "room.fissure.names": [
+  "oostoever",
+  "oever"
+ ],
+ "room.fissure.description": "Je bent op de oostoever van een kloof die dwars door de hal snijdt. De nevel is hier dik, en de kloof is te breed om over te springen.",
+ "room.westfissure.name": "de westkant van de kloof",
+ "room.westfissure.names": [
+  "westkant",
+  "de overkant"
+ ],
+ "room.westfissure.description": "Je bent aan de westkant van de kloof in de Hal der Nevelen.",
+ "room.kinghall.name": "de Hal van de Bergkoning",
+ "room.kinghall.names": [
+  "hal van de bergkoning",
+  "bergkoning",
+  "koningshal"
+ ],
+ "room.kinghall.description": "Je bent in de Hal van de Bergkoning, met gangen alle kanten op.",
+ "room.silver.name": "de lage gang",
+ "room.silver.names": [
+  "lage gang",
+  "noordgang"
+ ],
+ "room.silver.description": "Je bent in een lage noord-zuidgang bij een gat in de vloer. Het gat gaat omlaag naar een oost-westgang.",
+ "room.jewelry.name": "de zuidelijke zijkamer",
+ "room.jewelry.names": [
+  "zuidelijke zijkamer",
+  "zuidkamer"
+ ],
+ "room.jewelry.description": "Je bent in de zuidelijke zijkamer.",
+ "room.y2.name": "Y2",
+ "room.y2.names": [
+  "y2",
+  "de grote kamer"
+ ],
+ "room.y2.description": "Je bent in een grote kamer met een gang naar het zuiden en een wand van gebroken rots in het oosten. Midden in de kamer staat een grote Y2 op een rots. Een holle stem zegt: PLUGH.",
+ "room.home.name": "thuis",
+ "room.home.names": [
+  "huis",
+  "naar huis"
+ ],
+ "room.home.description": "Thuis.",
+ "item.lamp.name": "de koperen lamp",
+ "item.lamp.names": [
+  "lamp",
+  "koperen lamp",
+  "lantaarn"
+ ],
+ "item.lamp.description": "Een glimmende koperen lamp. Hij verlicht het donker waar je hem ook draagt.",
+ "item.lamp.here": "Er staat een glimmende koperen lamp in de buurt.",
+ "item.keys.name": "de sleutels",
+ "item.keys.names": [
+  "sleutels",
+  "sleutelbos",
+  "sleutel"
+ ],
+ "item.keys.description": "Gewoon een doodnormale sleutelbos.",
+ "item.keys.here": "Er liggen hier wat sleutels op de grond.",
+ "item.grate.name": "het rooster",
+ "item.grate.names": [
+  "rooster",
+  "stalen rooster"
+ ],
+ "item.grate.description": "Een stevig stalen rooster in beton. Het zit op slot.",
+ "item.cage.name": "de rieten kooi",
+ "item.cage.names": [
+  "kooi",
+  "rieten kooi"
+ ],
+ "item.cage.description": "Het is een kleine rieten kooi.",
+ "item.cage.here": "Er ligt een kleine, weggegooide rieten kooi in de buurt.",
+ "item.rod.name": "de zwarte staf",
+ "item.rod.names": [
+  "staf",
+  "zwarte staf",
+  "ster"
+ ],
+ "item.rod.description": "Het is een meter lange zwarte staf met een roestige ster aan één uiteinde.",
+ "item.rod.here": "Er ligt een meter lange zwarte staf met een roestige ster aan één uiteinde.",
+ "item.bird.name": "het vogeltje",
+ "item.bird.names": [
+  "vogel",
+  "vogeltje",
+  "de vogel"
+ ],
+ "item.bird.description": "Het vogeltje zingt voor je in zijn kooi.",
+ "item.bird.here": "Er zit hier een vrolijk vogeltje te zingen.",
+ "item.snake.name": "de slang",
+ "item.snake.names": [
+  "slang",
+  "reuzenslang",
+  "groene slang"
+ ],
+ "item.snake.description": "Ik zou er niet aan komen als ik jou was.",
+ "item.snake.here": "Een enorme groene, woeste slang verspert de weg!",
+ "item.fissure.name": "de kloof",
+ "item.fissure.names": [
+  "kloof",
+  "afgrond",
+  "spleet"
+ ],
+ "item.fissure.description": "De kloof is te breed om over te springen. De nevel wervelt erin.",
+ "item.nugget.name": "de goudklomp",
+ "item.nugget.names": [
+  "goud",
+  "goudklomp",
+  "klomp"
+ ],
+ "item.nugget.description": "Het is een grote, fonkelende goudklomp!",
+ "item.nugget.here": "Hier ligt een grote, fonkelende goudklomp!",
+ "item.diamonds.name": "de diamanten",
+ "item.diamonds.names": [
+  "diamanten",
+  "diamant"
+ ],
+ "item.diamonds.description": "Ze lijken van de hoogste kwaliteit!",
+ "item.diamonds.here": "Hier liggen diamanten!",
+ "item.silver.name": "de zilverstaven",
+ "item.silver.names": [
+  "zilver",
+  "staven",
+  "zilverstaven"
+ ],
+ "item.silver.description": "Die zijn vast een fortuin waard!",
+ "item.silver.here": "Hier liggen zilverstaven!",
+ "item.jewelry.name": "de sieraden",
+ "item.jewelry.names": [
+  "sieraden",
+  "juwelen"
+ ],
+ "item.jewelry.description": "Ze zijn werkelijk prachtig!",
+ "item.jewelry.here": "Hier liggen kostbare sieraden!",
+ "exit.road.in.names": [
+  "oost",
+  "naar het oosten",
+  "naar binnen",
+  "binnen"
+ ],
+ "exit.road.down.names": [
+  "zuid",
+  "naar het zuiden",
+  "omlaag",
+  "naar beneden",
+  "stroomafwaarts"
+ ],
+ "exit.building.out.names": [
+  "west",
+  "naar het westen",
+  "naar buiten",
+  "buiten"
+ ],
+ "exit.building.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.building.plugh.names": [
+  "plugh"
+ ],
+ "exit.building.home.names": [
+  "naar huis"
+ ],
+ "exit.valley.up.names": [
+  "noord",
+  "naar het noorden",
+  "omhoog",
+  "naar boven"
+ ],
+ "exit.valley.down.names": [
+  "zuid",
+  "naar het zuiden",
+  "omlaag",
+  "naar beneden",
+  "stroomafwaarts"
+ ],
+ "exit.slit.up.names": [
+  "noord",
+  "naar het noorden",
+  "omhoog",
+  "naar boven"
+ ],
+ "exit.slit.down.names": [
+  "zuid",
+  "naar het zuiden",
+  "omlaag",
+  "naar beneden",
+  "stroomafwaarts"
+ ],
+ "exit.grate.up.names": [
+  "noord",
+  "naar het noorden"
+ ],
+ "exit.grate.down.names": [
+  "omlaag",
+  "naar beneden",
+  "stroomafwaarts",
+  "naar binnen",
+  "binnen"
+ ],
+ "exit.belowgrate.up.names": [
+  "omhoog",
+  "naar boven",
+  "naar buiten",
+  "buiten"
+ ],
+ "exit.belowgrate.west.names": [
+  "west",
+  "naar het westen",
+  "naar binnen",
+  "binnen"
+ ],
+ "exit.cobble.east.names": [
+  "oost",
+  "naar het oosten"
+ ],
+ "exit.cobble.west.names": [
+  "west",
+  "naar het westen"
+ ],
+ "exit.debris.east.names": [
+  "oost",
+  "naar het oosten"
+ ],
+ "exit.debris.west.names": [
+  "west",
+  "naar het westen",
+  "omhoog",
+  "naar boven"
+ ],
+ "exit.debris.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.bird.east.names": [
+  "oost",
+  "naar het oosten"
+ ],
+ "exit.bird.west.names": [
+  "west",
+  "naar het westen"
+ ],
+ "exit.pittop.east.names": [
+  "oost",
+  "naar het oosten"
+ ],
+ "exit.pittop.down.names": [
+  "omlaag",
+  "naar beneden",
+  "stroomafwaarts"
+ ],
+ "exit.mist.up.names": [
+  "omhoog",
+  "naar boven"
+ ],
+ "exit.mist.south.names": [
+  "zuid",
+  "naar het zuiden"
+ ],
+ "exit.mist.west.names": [
+  "west",
+  "naar het westen"
+ ],
+ "exit.mist.down.names": [
+  "omlaag",
+  "naar beneden",
+  "stroomafwaarts"
+ ],
+ "exit.nugget.north.names": [
+  "noord",
+  "naar het noorden",
+  "naar buiten",
+  "buiten"
+ ],
+ "exit.fissure.east.names": [
+  "oost",
+  "naar het oosten"
+ ],
+ "exit.fissure.west.names": [
+  "west",
+  "naar het westen"
+ ],
+ "exit.westfissure.east.names": [
+  "oost",
+  "naar het oosten"
+ ],
+ "exit.kinghall.up.names": [
+  "omhoog",
+  "naar boven"
+ ],
+ "exit.kinghall.north.names": [
+  "noord",
+  "naar het noorden"
+ ],
+ "exit.kinghall.south.names": [
+  "zuid",
+  "naar het zuiden"
+ ],
+ "exit.silver.south.names": [
+  "zuid",
+  "naar het zuiden"
+ ],
+ "exit.silver.north.names": [
+  "noord",
+  "naar het noorden"
+ ],
+ "exit.jewelry.north.names": [
+  "noord",
+  "naar het noorden",
+  "naar buiten",
+  "buiten"
+ ],
+ "exit.y2.south.names": [
+  "zuid",
+  "naar het zuiden"
+ ],
+ "exit.y2.plugh.names": [
+  "plugh"
+ ],
+ "flag.fissure:bridge_up": "Er spant nu een kristallen brug over de kloof.",
+ "flag.westfissure:bridge_up": "Er spant nu een kristallen brug over de kloof.",
+ "say.grate_locked": "Het rooster zit op slot.",
+ "say.fissure_wide": "De kloof is te breed om over te springen. Er is geen weg naar de overkant.",
+ "say.snake_blocks": "Je komt niet langs de slang.",
+ "say.treasures_missing": "Je kunt nog niet naar huis: vier schatten wachten in de grot – goud, diamanten, zilver en sieraden.",
+ "say.grate_unlocked": "Het rooster is nu open.",
+ "say.bird_flees": "Het vogeltje fladdert buiten je bereik. Je hebt iets nodig om het in te houden.",
+ "say.bird_caught": "Je vangt het vogeltje in de rieten kooi.",
+ "say.snake_driven": "Je doet de kooi open. Het vogeltje valt de groene slang aan en jaagt hem in een verbazingwekkende werveling weg! Dan vliegt het het donker in.",
+ "say.bridge_appears": "Je zwaait met de staf. Er spant nu een kristallen brug over de kloof.",
+ "say.dwarf_1": "Een kleine dwerg kwam net om een hoek, zag je, gooide een bijltje naar je – mis – vloekte en rende weg.",
+ "say.dwarf_2": "Een kleine dwerg gluurt achter een rots vandaan, mompelt iets over dieven en verdwijnt.",
+ "say.dwarf_3": "Ergens in het donker lacht een dwerg. Het geluid echoot maar door.",
+ "say.hint_lamp": "Grotten zijn donker. Is er iets in het bronhuis dat licht geeft?",
+ "say.hint_lamp_2": "Pak de koperen lamp in het bronhuis.",
+ "say.hint_keys": "De sleutels in het bronhuis lijken ergens op te passen.",
+ "say.hint_grate": "Volg de beek stroomafwaarts, naar het stalen rooster.",
+ "say.hint_grate_2": "Zeg bij het rooster: gebruik de sleutels op het rooster.",
+ "say.hint_cage": "In de keienkruipgang staat een rieten kooi. Misschien wil iets daarin wonen.",
+ "say.hint_bird": "Het vogeltje blijft niet stil zitten in je handen. Vang het in de kooi.",
+ "say.hint_snake": "Een woeste slang verspert de weg. Wat zou een slang bang maken?",
+ "say.hint_snake_2": "Zeg in de Hal van de Bergkoning: gebruik de vogel op de slang.",
+ "say.hint_rod": "De zwarte staf heeft een roestige ster aan het eind – een soort toverstaf.",
+ "say.hint_rod_2": "Zeg bij de kloof: gebruik de staf op de kloof.",
+ "say.hint_nugget": "Er is goud ten zuiden van de Hal der Nevelen.",
+ "say.hint_diamonds": "Aan de overkant van de kloof fonkelen diamanten.",
+ "say.hint_silver": "Zilver ligt ten noorden van de Hal van de Bergkoning.",
+ "say.hint_jewelry": "Sieraden wachten ten zuiden van de Hal van de Bergkoning.",
+ "say.hint_home": "Breng de schatten naar het bronhuis en zeg: ga naar huis.",
+ "say.hint_home_2": "Toverwoorden brengen je meteen naar het bronhuis: XYZZY vanuit de puinkamer, PLUGH vanuit Y2."
+}

@@ -1,0 +1,439 @@
+{
+ "title": "La caverna colossale",
+ "names": [
+  "la caverna colossale",
+  "caverna colossale",
+  "colossal cave",
+  "la caverna",
+  "l'avventura"
+ ],
+ "about": "Qui vicino c'è la Caverna Colossale, dove altri hanno trovato fortune in tesori e oro. La primissima avventura testuale, di Will Crowther e Don Woods.",
+ "intro": [
+  "Qui vicino c'è la Caverna Colossale, dove altri hanno trovato fortune in tesori e oro, anche se si dice che alcuni di quelli che entrano non si vedano mai più.",
+  "Si dice che nella caverna funzioni la magia. Trova i quattro tesori – oro, diamanti, argento e gioielli – e riportali alla casa del pozzo. Poi di': torna a casa."
+ ],
+ "win": [
+  "Posi i tesori nella casa del pozzo: oro, diamanti, argento e gioielli. Laggiù in fondo, un nano brontola.",
+  "Hai conquistato la Caverna Colossale! La tua fortuna è fatta, e ogni avventuriero dopo di te ricorderà il tuo nome."
+ ],
+ "room.road.name": "la fine della strada",
+ "room.road.names": [
+  "strada",
+  "fine della strada"
+ ],
+ "room.road.description": "Sei alla fine di una strada, davanti a un piccolo edificio di mattoni. Intorno a te c'è il bosco. Un ruscello esce dall'edificio e scende in una forra.",
+ "room.building.name": "la casa del pozzo",
+ "room.building.names": [
+  "edificio",
+  "l'edificio",
+  "casa del pozzo",
+  "casa"
+ ],
+ "room.building.description": "Sei dentro un edificio, una casa del pozzo costruita su una grande sorgente.",
+ "room.valley.name": "la valle",
+ "room.valley.names": [
+  "valle",
+  "la valle"
+ ],
+ "room.valley.description": "Sei in una valle nel bosco, accanto a un ruscello che salta su un letto roccioso.",
+ "room.slit.name": "la fessura nel letto del ruscello",
+ "room.slit.names": [
+  "fessura",
+  "letto del ruscello",
+  "ruscello"
+ ],
+ "room.slit.description": "Ai tuoi piedi tutta l'acqua del ruscello si getta in una fessura di cinque centimetri nella roccia. Più a valle il letto è roccia nuda.",
+ "room.grate.name": "la conca",
+ "room.grate.names": [
+  "conca",
+  "la conca"
+ ],
+ "room.grate.description": "Sei in una conca profonda sei metri, con il fondo di terra nuda. Nella terra c'è una robusta grata d'acciaio fissata nel cemento. Un letto asciutto porta nella conca.",
+ "room.belowgrate.name": "la stanza sotto la grata",
+ "room.belowgrate.names": [
+  "stanza"
+ ],
+ "room.belowgrate.description": "Sei in una piccola stanza sotto una grata d'acciaio che dà sulla superficie. Un cunicolo basso sui ciottoli porta verso ovest.",
+ "room.cobble.name": "il cunicolo dei ciottoli",
+ "room.cobble.names": [
+  "cunicolo dei ciottoli",
+  "cunicolo",
+  "ciottoli"
+ ],
+ "room.cobble.description": "Strisci sui ciottoli in un passaggio basso. In fondo, a est, c'è una luce fioca.",
+ "room.debris.name": "la sala dei detriti",
+ "room.debris.names": [
+  "sala dei detriti",
+  "detriti"
+ ],
+ "room.debris.description": "Sei in una sala piena di detriti portati dalla superficie. Un passaggio basso e largo è qui ostruito da fango e detriti, ma un canyon scomodo sale verso ovest. Nel fango qualcuno ha scarabocchiato: PAROLA MAGICA XYZZY.",
+ "room.bird.name": "la sala dell'uccello",
+ "room.bird.names": [
+  "sala dell'uccello",
+  "la splendida sala"
+ ],
+ "room.bird.description": "Sei in una splendida sala alta dieci metri. Le pareti sono fiumi ghiacciati di pietra arancione. Un canyon scomodo e un buon passaggio escono a est e a ovest.",
+ "room.pittop.name": "il bordo del piccolo pozzo",
+ "room.pittop.names": [
+  "piccolo pozzo",
+  "pozzo",
+  "buco"
+ ],
+ "room.pittop.description": "Ai tuoi piedi c'è un piccolo pozzo che esala tracce di nebbia bianca. Un passaggio verso est finisce qui, tranne una piccola crepa che prosegue.",
+ "room.mist.name": "la Sala delle Nebbie",
+ "room.mist.names": [
+  "sala delle nebbie",
+  "nebbia",
+  "la sala"
+ ],
+ "room.mist.description": "Sei all'estremità di una sala immensa che si allunga verso ovest a perdita d'occhio. Vicino, un'ampia scalinata di pietra scende. La sala è piena di veli di nebbia bianca che ondeggiano quasi fossero vivi. Un vento freddo sale dalla scalinata. C'è un passaggio a sud e la cima di una cupola alle tue spalle.",
+ "room.nugget.name": "la stanza bassa",
+ "room.nugget.names": [
+  "stanza bassa",
+  "la stanza dell'oro"
+ ],
+ "room.nugget.description": "È una stanza bassa con un rozzo biglietto sul muro. Dice: Non riuscirai a portarlo su per le scale.",
+ "room.fissure.name": "la sponda est del crepaccio",
+ "room.fissure.names": [
+  "sponda est",
+  "sponda"
+ ],
+ "room.fissure.description": "Sei sulla sponda est di un crepaccio che taglia da parte a parte la sala. La nebbia qui è fitta, e il crepaccio è troppo largo per saltarlo.",
+ "room.westfissure.name": "il lato ovest del crepaccio",
+ "room.westfissure.names": [
+  "lato ovest",
+  "l'altro lato"
+ ],
+ "room.westfissure.description": "Sei sul lato ovest del crepaccio, nella Sala delle Nebbie.",
+ "room.kinghall.name": "la Sala del Re della Montagna",
+ "room.kinghall.names": [
+  "sala del re della montagna",
+  "re della montagna",
+  "sala del re"
+ ],
+ "room.kinghall.description": "Sei nella Sala del Re della Montagna, con passaggi in tutte le direzioni.",
+ "room.silver.name": "il passaggio basso",
+ "room.silver.names": [
+  "passaggio basso",
+  "passaggio nord"
+ ],
+ "room.silver.description": "Sei in un passaggio basso nord-sud, vicino a un buco nel pavimento. Il buco scende a un passaggio est-ovest.",
+ "room.jewelry.name": "la stanza laterale sud",
+ "room.jewelry.names": [
+  "stanza laterale sud",
+  "stanza sud"
+ ],
+ "room.jewelry.description": "Sei nella stanza laterale sud.",
+ "room.y2.name": "Y2",
+ "room.y2.names": [
+  "y2",
+  "la grande sala"
+ ],
+ "room.y2.description": "Sei in una grande sala, con un passaggio a sud e una parete di roccia spezzata a est. Al centro c'è una grande Y2 su una roccia. Una voce cavernosa dice: PLUGH.",
+ "room.home.name": "casa",
+ "room.home.names": [
+  "casa",
+  "a casa"
+ ],
+ "room.home.description": "Casa.",
+ "item.lamp.name": "la lampada d'ottone",
+ "item.lamp.names": [
+  "lampada",
+  "lampada d'ottone",
+  "lanterna"
+ ],
+ "item.lamp.description": "Una lucida lampada d'ottone. Illumina il buio dovunque la porti.",
+ "item.lamp.here": "C'è una lucida lampada d'ottone qui vicino.",
+ "item.keys.name": "le chiavi",
+ "item.keys.names": [
+  "chiavi",
+  "mazzo di chiavi",
+  "chiave"
+ ],
+ "item.keys.description": "È un mazzo di chiavi del tutto normale.",
+ "item.keys.here": "Ci sono delle chiavi per terra.",
+ "item.grate.name": "la grata",
+ "item.grate.names": [
+  "grata",
+  "grata d'acciaio"
+ ],
+ "item.grate.description": "Una robusta grata d'acciaio fissata nel cemento. È chiusa a chiave.",
+ "item.cage.name": "la gabbia di vimini",
+ "item.cage.names": [
+  "gabbia",
+  "gabbia di vimini"
+ ],
+ "item.cage.description": "È una piccola gabbia di vimini.",
+ "item.cage.here": "C'è una piccola gabbia di vimini abbandonata qui vicino.",
+ "item.rod.name": "la verga nera",
+ "item.rod.names": [
+  "verga",
+  "verga nera",
+  "stella"
+ ],
+ "item.rod.description": "È una verga nera lunga un metro, con una stella arrugginita in cima.",
+ "item.rod.here": "C'è una verga nera lunga un metro, con una stella arrugginita in cima.",
+ "item.bird.name": "l'uccellino",
+ "item.bird.names": [
+  "uccello",
+  "uccellino",
+  "l'uccello"
+ ],
+ "item.bird.description": "L'uccellino ti canta qualcosa dalla sua gabbia.",
+ "item.bird.here": "Un allegro uccellino è qui che canta.",
+ "item.snake.name": "il serpente",
+ "item.snake.names": [
+  "serpente",
+  "serpente enorme",
+  "serpente verde"
+ ],
+ "item.snake.description": "Al posto tuo non lo stuzzicherei.",
+ "item.snake.here": "Un enorme serpente verde e feroce sbarra la strada!",
+ "item.fissure.name": "il crepaccio",
+ "item.fissure.names": [
+  "crepaccio",
+  "l'abisso",
+  "abisso"
+ ],
+ "item.fissure.description": "Il crepaccio è troppo largo per saltarlo. La nebbia ci turbina dentro.",
+ "item.nugget.name": "la pepita d'oro",
+ "item.nugget.names": [
+  "oro",
+  "pepita",
+  "pepita d'oro",
+  "l'oro"
+ ],
+ "item.nugget.description": "È una grossa pepita d'oro scintillante!",
+ "item.nugget.here": "C'è una grossa pepita d'oro scintillante qui!",
+ "item.diamonds.name": "i diamanti",
+ "item.diamonds.names": [
+  "diamanti",
+  "diamante"
+ ],
+ "item.diamonds.description": "Sembrano della migliore qualità!",
+ "item.diamonds.here": "Ci sono dei diamanti qui!",
+ "item.silver.name": "i lingotti d'argento",
+ "item.silver.names": [
+  "argento",
+  "lingotti",
+  "lingotti d'argento",
+  "l'argento"
+ ],
+ "item.silver.description": "Valgono di sicuro una fortuna!",
+ "item.silver.here": "Ci sono dei lingotti d'argento qui!",
+ "item.jewelry.name": "i gioielli",
+ "item.jewelry.names": [
+  "gioielli",
+  "gioiello"
+ ],
+ "item.jewelry.description": "Sono davvero squisiti!",
+ "item.jewelry.here": "Ci sono dei gioielli preziosi qui!",
+ "exit.road.in.names": [
+  "est",
+  "a est",
+  "dentro"
+ ],
+ "exit.road.down.names": [
+  "sud",
+  "a sud",
+  "giù",
+  "sotto",
+  "a valle"
+ ],
+ "exit.building.out.names": [
+  "ovest",
+  "a ovest",
+  "fuori"
+ ],
+ "exit.building.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.building.plugh.names": [
+  "plugh"
+ ],
+ "exit.building.home.names": [
+  "a casa",
+  "torna a casa"
+ ],
+ "exit.valley.up.names": [
+  "nord",
+  "a nord",
+  "su",
+  "sopra"
+ ],
+ "exit.valley.down.names": [
+  "sud",
+  "a sud",
+  "giù",
+  "sotto",
+  "a valle"
+ ],
+ "exit.slit.up.names": [
+  "nord",
+  "a nord",
+  "su",
+  "sopra"
+ ],
+ "exit.slit.down.names": [
+  "sud",
+  "a sud",
+  "giù",
+  "sotto",
+  "a valle"
+ ],
+ "exit.grate.up.names": [
+  "nord",
+  "a nord"
+ ],
+ "exit.grate.down.names": [
+  "giù",
+  "sotto",
+  "a valle",
+  "dentro"
+ ],
+ "exit.belowgrate.up.names": [
+  "su",
+  "sopra",
+  "fuori"
+ ],
+ "exit.belowgrate.west.names": [
+  "ovest",
+  "a ovest",
+  "dentro"
+ ],
+ "exit.cobble.east.names": [
+  "est",
+  "a est"
+ ],
+ "exit.cobble.west.names": [
+  "ovest",
+  "a ovest"
+ ],
+ "exit.debris.east.names": [
+  "est",
+  "a est"
+ ],
+ "exit.debris.west.names": [
+  "ovest",
+  "a ovest",
+  "su",
+  "sopra"
+ ],
+ "exit.debris.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.bird.east.names": [
+  "est",
+  "a est"
+ ],
+ "exit.bird.west.names": [
+  "ovest",
+  "a ovest"
+ ],
+ "exit.pittop.east.names": [
+  "est",
+  "a est"
+ ],
+ "exit.pittop.down.names": [
+  "giù",
+  "sotto",
+  "a valle"
+ ],
+ "exit.mist.up.names": [
+  "su",
+  "sopra"
+ ],
+ "exit.mist.south.names": [
+  "sud",
+  "a sud"
+ ],
+ "exit.mist.west.names": [
+  "ovest",
+  "a ovest"
+ ],
+ "exit.mist.down.names": [
+  "giù",
+  "sotto",
+  "a valle"
+ ],
+ "exit.nugget.north.names": [
+  "nord",
+  "a nord",
+  "fuori"
+ ],
+ "exit.fissure.east.names": [
+  "est",
+  "a est"
+ ],
+ "exit.fissure.west.names": [
+  "ovest",
+  "a ovest"
+ ],
+ "exit.westfissure.east.names": [
+  "est",
+  "a est"
+ ],
+ "exit.kinghall.up.names": [
+  "su",
+  "sopra"
+ ],
+ "exit.kinghall.north.names": [
+  "nord",
+  "a nord"
+ ],
+ "exit.kinghall.south.names": [
+  "sud",
+  "a sud"
+ ],
+ "exit.silver.south.names": [
+  "sud",
+  "a sud"
+ ],
+ "exit.silver.north.names": [
+  "nord",
+  "a nord"
+ ],
+ "exit.jewelry.north.names": [
+  "nord",
+  "a nord",
+  "fuori"
+ ],
+ "exit.y2.south.names": [
+  "sud",
+  "a sud"
+ ],
+ "exit.y2.plugh.names": [
+  "plugh"
+ ],
+ "flag.fissure:bridge_up": "Ora un ponte di cristallo attraversa il crepaccio.",
+ "flag.westfissure:bridge_up": "Ora un ponte di cristallo attraversa il crepaccio.",
+ "say.grate_locked": "La grata è chiusa a chiave.",
+ "say.fissure_wide": "Il crepaccio è troppo largo per saltarlo. Non c'è modo di attraversare.",
+ "say.snake_blocks": "Non riesci a passare oltre il serpente.",
+ "say.treasures_missing": "Non puoi ancora tornare a casa: quattro tesori ti aspettano nella caverna – oro, diamanti, argento e gioielli.",
+ "say.grate_unlocked": "Ora la grata è aperta.",
+ "say.bird_flees": "L'uccello svolazza fuori dalla tua portata. Ti serve qualcosa in cui tenerlo.",
+ "say.bird_caught": "Catturi l'uccello nella gabbia di vimini.",
+ "say.snake_driven": "Apri la gabbia. L'uccellino attacca il serpente verde e, in un vortice sbalorditivo, lo scaccia! Poi vola via nel buio.",
+ "say.bridge_appears": "Agiti la verga. Ora un ponte di cristallo attraversa il crepaccio.",
+ "say.dwarf_1": "Un piccolo nano è appena sbucato da un angolo, ti ha visto, ti ha tirato un'accetta – mancandoti –, ha imprecato ed è scappato.",
+ "say.dwarf_2": "Un piccolo nano sbircia da dietro una roccia, borbotta qualcosa sui ladri e sparisce.",
+ "say.dwarf_3": "Da qualche parte nel buio un nano ride. L'eco rimbomba ancora e ancora.",
+ "say.hint_lamp": "Le caverne sono buie. C'è qualcosa nella casa del pozzo che fa luce?",
+ "say.hint_lamp_2": "Prendi la lampada d'ottone nella casa del pozzo.",
+ "say.hint_keys": "Le chiavi della casa del pozzo sembrano aprire qualcosa.",
+ "say.hint_grate": "Segui il ruscello verso valle, fino alla grata d'acciaio.",
+ "say.hint_grate_2": "Alla grata, di': usa le chiavi sulla grata.",
+ "say.hint_cage": "Nel cunicolo dei ciottoli c'è una gabbia di vimini. Forse qualcosa vorrebbe abitarci.",
+ "say.hint_bird": "L'uccellino non sta fermo nelle tue mani. Catturalo con la gabbia.",
+ "say.hint_snake": "Un serpente feroce sbarra la strada. Cosa potrebbe spaventare un serpente?",
+ "say.hint_snake_2": "Nella Sala del Re della Montagna, di': usa l'uccello sul serpente.",
+ "say.hint_rod": "La verga nera ha una stella arrugginita in cima: una specie di bacchetta magica.",
+ "say.hint_rod_2": "Al crepaccio, di': usa la verga sul crepaccio.",
+ "say.hint_nugget": "C'è dell'oro a sud della Sala delle Nebbie.",
+ "say.hint_diamonds": "Dei diamanti brillano dall'altra parte del crepaccio.",
+ "say.hint_silver": "L'argento è a nord della Sala del Re della Montagna.",
+ "say.hint_jewelry": "I gioielli aspettano a sud della Sala del Re della Montagna.",
+ "say.hint_home": "Porta i tesori alla casa del pozzo e di': torna a casa.",
+ "say.hint_home_2": "Le parole magiche ti portano dritto alla casa del pozzo: XYZZY dalla sala dei detriti, PLUGH da Y2."
+}

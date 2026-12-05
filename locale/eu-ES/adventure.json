@@ -1,0 +1,437 @@
+{
+ "title": "Kobazulo erraldoia",
+ "names": [
+  "kobazulo erraldoia",
+  "kobazulo erraldoian",
+  "colossal cave",
+  "kobazuloa",
+  "abentura"
+ ],
+ "about": "Hemendik gertu dago Kobazulo Erraldoia, non beste batzuek altxorretan eta urretan fortunak aurkitu dituzten. Testu-abentura guztien lehena, Will Crowther eta Don Woodsena.",
+ "intro": [
+  "Hemendik gertu dago Kobazulo Erraldoia, non beste batzuek altxorretan eta urretan fortunak aurkitu dituzten – nahiz eta esaten den sartzen diren batzuk ez direla inoiz berriro ikusten.",
+  "Esaten dute magiak funtzionatzen duela kobazuloan. Aurkitu lau altxorrak – urrea, diamanteak, zilarra eta bitxiak – eta eraman itzazu putzu-etxera. Gero esan: joan etxera."
+ ],
+ "win": [
+  "Altxorrak putzu-etxean uzten dituzu: urrea, diamanteak, zilarra eta bitxiak. Behean, ipotx batek marmar egiten du.",
+  "Kobazulo Erraldoia konkistatu duzu! Zure fortuna eginda dago, eta zure ondoren datozen abenturazale guztiek gogoratuko dute zure izena."
+ ],
+ "room.road.name": "bidearen amaiera",
+ "room.road.names": [
+  "bidea",
+  "bidearen amaiera"
+ ],
+ "room.road.description": "Bide baten amaieran zaude, adreiluzko eraikin txiki baten aurrean. Zure inguruan basoa dago. Erreka txiki bat eraikinetik irten eta sakan batean behera doa.",
+ "room.building.name": "putzu-etxea",
+ "room.building.names": [
+  "eraikina",
+  "putzu-etxea",
+  "etxea"
+ ],
+ "room.building.description": "Eraikin baten barruan zaude, iturburu handi baten gaineko putzu-etxe batean.",
+ "room.valley.name": "harana",
+ "room.valley.names": [
+  "harana",
+  "haranera"
+ ],
+ "room.valley.description": "Baso barruko haran batean zaude, ohe harritsu batean jauzika doan erreka baten ondoan.",
+ "room.slit.name": "errekako arraila",
+ "room.slit.names": [
+  "arraila",
+  "errekaren ohea",
+  "erreka"
+ ],
+ "room.slit.description": "Zure oinetan, errekako ur guztia harkaitzeko bost zentimetroko arrailan erortzen da. Beherago, ohea harkaitz biluzia da.",
+ "room.grate.name": "hondunea",
+ "room.grate.names": [
+  "hondunea",
+  "hondunera"
+ ],
+ "room.grate.description": "Sei metroko hondune batean zaude, lur biluzia hondoan duela. Lurrean altzairuzko burdin-sare sendo bat dago, hormigoian sartuta. Erreka-ohe lehor batek hondunera darama.",
+ "room.belowgrate.name": "burdin-sarearen azpiko ganbera",
+ "room.belowgrate.names": [
+  "ganbera"
+ ],
+ "room.belowgrate.description": "Ganbera txiki batean zaude, gainazalera ematen duen altzairuzko burdin-sare baten azpian. Harri-koskorren gaineko pasabide baxu batek mendebaldera darama.",
+ "room.cobble.name": "koskor-pasabidea",
+ "room.cobble.names": [
+  "koskor-pasabidea",
+  "pasabidea",
+  "koskorrak"
+ ],
+ "room.cobble.description": "Harri-koskorren gainean arrastaka zoaz pasabide baxu batean. Ekialdeko muturrean argi ahul bat dago.",
+ "room.debris.name": "hondakin-gela",
+ "room.debris.names": [
+  "hondakin-gela",
+  "hondakinak"
+ ],
+ "room.debris.description": "Gainazaletik ekarritako hondakinez betetako gela batean zaude. Pasabide zabal eta baxu bat lokatzez eta hondakinez buxatuta dago hemen, baina arroila deseroso batek gora eta mendebaldera egiten du. Lokatzean norbaitek idatzi du: HITZ MAGIKOA XYZZY.",
+ "room.bird.name": "txoriaren ganbera",
+ "room.bird.names": [
+  "txoriaren ganbera",
+  "ganbera ederra"
+ ],
+ "room.bird.description": "Hamar metroko ganbera eder batean zaude. Hormak harri laranjazko ibai izoztuak dira. Arroila deseroso bat eta pasabide on bat ekialdera eta mendebaldera irteten dira.",
+ "room.pittop.name": "putzu txikiaren ertza",
+ "room.pittop.names": [
+  "putzu txikia",
+  "putzua",
+  "zuloa"
+ ],
+ "room.pittop.description": "Zure oinetan putzu txiki bat dago, laino zuriaren arrastoak arnasten dituena. Ekialdeko pasabide bat hemen amaitzen da, aurrera doan pitzadura txiki bat izan ezik.",
+ "room.mist.name": "Lainoen Aretoa",
+ "room.mist.names": [
+  "lainoen aretoa",
+  "lainoa",
+  "aretoa"
+ ],
+ "room.mist.description": "Mendebaldera begiz jo ezin den arte luzatzen den areto erraldoi baten muturrean zaude. Gertu, harrizko eskailera zabal bat jaisten da. Aretoa laino zuri-mantuz beteta dago, bizirik baleude bezala kulunkan. Haize hotz bat igotzen da eskaileratik. Pasabide bat dago hegoaldean, eta kupula baten gailurra zure atzean.",
+ "room.nugget.name": "gela baxua",
+ "room.nugget.names": [
+  "gela baxua",
+  "urrezko gela"
+ ],
+ "room.nugget.description": "Gela baxu bat da, horman ohar zakar batekin. Hau dio: Ez duzu eskaileratik gora eramango.",
+ "room.fissure.name": "arrakalaren ekialdeko ertza",
+ "room.fissure.names": [
+  "ekialdeko ertza",
+  "ertza"
+ ],
+ "room.fissure.description": "Aretoa alde batetik bestera zeharkatzen duen arrakala baten ekialdeko ertzean zaude. Lainoa lodia da hemen, eta arrakala zabalegia da jauzi egiteko.",
+ "room.westfissure.name": "arrakalaren mendebaldeko aldea",
+ "room.westfissure.names": [
+  "mendebaldeko aldea",
+  "beste aldea"
+ ],
+ "room.westfissure.description": "Arrakalaren mendebaldeko aldean zaude, Lainoen Aretoan.",
+ "room.kinghall.name": "Mendiko Erregearen Aretoa",
+ "room.kinghall.names": [
+  "mendiko erregearen aretoa",
+  "mendiko erregea",
+  "erregearen aretoa"
+ ],
+ "room.kinghall.description": "Mendiko Erregearen Aretoan zaude, norabide guztietara pasabideak dituela.",
+ "room.silver.name": "pasabide baxua",
+ "room.silver.names": [
+  "pasabide baxua",
+  "iparraldeko pasabidea"
+ ],
+ "room.silver.description": "Iparretik hegora doan pasabide baxu batean zaude, lurreko zulo baten ondoan. Zuloa ekialdetik mendebaldera doan pasabide batera jaisten da.",
+ "room.jewelry.name": "hegoaldeko alboko ganbera",
+ "room.jewelry.names": [
+  "hegoaldeko alboko ganbera",
+  "hegoaldeko ganbera"
+ ],
+ "room.jewelry.description": "Hegoaldeko alboko ganberan zaude.",
+ "room.y2.name": "Y2",
+ "room.y2.names": [
+  "y2",
+  "gela handia"
+ ],
+ "room.y2.description": "Gela handi batean zaude, hegoaldean pasabide bat eta ekialdean harri hautsizko horma bat dituela. Erdian Y2 handi bat dago harkaitz batean. Ahots hutsal batek dio: PLUGH.",
+ "room.home.name": "etxea",
+ "room.home.names": [
+  "etxera"
+ ],
+ "room.home.description": "Etxea.",
+ "item.lamp.name": "letoizko lanpara",
+ "item.lamp.names": [
+  "lanpara",
+  "letoizko lanpara",
+  "farola"
+ ],
+ "item.lamp.description": "Letoizko lanpara distiratsu bat. Iluntasuna argitzen du eramaten duzun lekuan.",
+ "item.lamp.here": "Letoizko lanpara distiratsu bat dago gertu.",
+ "item.keys.name": "giltzak",
+ "item.keys.names": [
+  "giltzak",
+  "giltza-sorta",
+  "giltza"
+ ],
+ "item.keys.description": "Giltza-sorta arrunt bat besterik ez.",
+ "item.keys.here": "Giltza batzuk daude lurrean.",
+ "item.grate.name": "burdin-sarea",
+ "item.grate.names": [
+  "burdin-sarea",
+  "burdin-sarean",
+  "altzairuzko sarea"
+ ],
+ "item.grate.description": "Altzairuzko burdin-sare sendo bat, hormigoian sartua. Giltzaz itxita dago.",
+ "item.cage.name": "zumezko kaiola",
+ "item.cage.names": [
+  "kaiola",
+  "zumezko kaiola"
+ ],
+ "item.cage.description": "Zumezko kaiola txiki bat da.",
+ "item.cage.here": "Zumezko kaiola txiki bat dago gertu botata.",
+ "item.rod.name": "makila beltza",
+ "item.rod.names": [
+  "makila",
+  "makila beltza",
+  "izarra"
+ ],
+ "item.rod.description": "Metro bateko makila beltz bat da, mutur batean izar herdoildu bat duela.",
+ "item.rod.here": "Metro bateko makila beltz bat dago gertu, mutur batean izar herdoildu bat duela.",
+ "item.bird.name": "txori txikia",
+ "item.bird.names": [
+  "txoria",
+  "txori txikia"
+ ],
+ "item.bird.description": "Txori txikiak kantatu egiten dizu bere kaiolatik.",
+ "item.bird.here": "Txori txiki alai bat dago hemen kantari.",
+ "item.snake.name": "sugea",
+ "item.snake.names": [
+  "sugea",
+  "sugeari",
+  "suge erraldoia",
+  "suge berdea"
+ ],
+ "item.snake.description": "Zu banintz, ez nintzateke harekin sartuko.",
+ "item.snake.here": "Suge berde erraldoi eta basati batek bidea oztopatzen du!",
+ "item.fissure.name": "arrakala",
+ "item.fissure.names": [
+  "arrakala",
+  "arrakalan",
+  "leizea"
+ ],
+ "item.fissure.description": "Arrakala zabalegia da jauzi egiteko. Lainoa zurrunbiloka dabil barruan.",
+ "item.nugget.name": "urrezko koskorra",
+ "item.nugget.names": [
+  "urrea",
+  "koskorra",
+  "urrezko koskorra"
+ ],
+ "item.nugget.description": "Urrezko koskor handi eta distiratsu bat da!",
+ "item.nugget.here": "Urrezko koskor handi eta distiratsu bat dago hemen!",
+ "item.diamonds.name": "diamanteak",
+ "item.diamonds.names": [
+  "diamanteak",
+  "diamantea"
+ ],
+ "item.diamonds.description": "Kalitate onenekoak dirudite!",
+ "item.diamonds.here": "Diamanteak daude hemen!",
+ "item.silver.name": "zilar-barrak",
+ "item.silver.names": [
+  "zilarra",
+  "barrak",
+  "zilar-barrak"
+ ],
+ "item.silver.description": "Fortuna bat balio dute, seguru!",
+ "item.silver.here": "Zilar-barrak daude hemen!",
+ "item.jewelry.name": "bitxiak",
+ "item.jewelry.names": [
+  "bitxiak",
+  "harribitxiak"
+ ],
+ "item.jewelry.description": "Zoragarriak dira!",
+ "item.jewelry.here": "Bitxi bikainak daude hemen!",
+ "exit.road.in.names": [
+  "ekialdera",
+  "ekialdea",
+  "barrura",
+  "sartu"
+ ],
+ "exit.road.down.names": [
+  "hegoaldera",
+  "hegoaldea",
+  "behera",
+  "jaitsi"
+ ],
+ "exit.building.out.names": [
+  "mendebaldera",
+  "mendebaldea",
+  "kanpora",
+  "irten"
+ ],
+ "exit.building.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.building.plugh.names": [
+  "plugh"
+ ],
+ "exit.building.home.names": [
+  "etxera",
+  "joan etxera"
+ ],
+ "exit.valley.up.names": [
+  "iparraldera",
+  "iparraldea",
+  "gora",
+  "igo"
+ ],
+ "exit.valley.down.names": [
+  "hegoaldera",
+  "hegoaldea",
+  "behera",
+  "jaitsi"
+ ],
+ "exit.slit.up.names": [
+  "iparraldera",
+  "iparraldea",
+  "gora",
+  "igo"
+ ],
+ "exit.slit.down.names": [
+  "hegoaldera",
+  "hegoaldea",
+  "behera",
+  "jaitsi"
+ ],
+ "exit.grate.up.names": [
+  "iparraldera",
+  "iparraldea"
+ ],
+ "exit.grate.down.names": [
+  "behera",
+  "jaitsi",
+  "barrura",
+  "sartu"
+ ],
+ "exit.belowgrate.up.names": [
+  "gora",
+  "igo",
+  "kanpora",
+  "irten"
+ ],
+ "exit.belowgrate.west.names": [
+  "mendebaldera",
+  "mendebaldea",
+  "barrura",
+  "sartu"
+ ],
+ "exit.cobble.east.names": [
+  "ekialdera",
+  "ekialdea"
+ ],
+ "exit.cobble.west.names": [
+  "mendebaldera",
+  "mendebaldea"
+ ],
+ "exit.debris.east.names": [
+  "ekialdera",
+  "ekialdea"
+ ],
+ "exit.debris.west.names": [
+  "mendebaldera",
+  "mendebaldea",
+  "gora",
+  "igo"
+ ],
+ "exit.debris.xyzzy.names": [
+  "xyzzy"
+ ],
+ "exit.bird.east.names": [
+  "ekialdera",
+  "ekialdea"
+ ],
+ "exit.bird.west.names": [
+  "mendebaldera",
+  "mendebaldea"
+ ],
+ "exit.pittop.east.names": [
+  "ekialdera",
+  "ekialdea"
+ ],
+ "exit.pittop.down.names": [
+  "behera",
+  "jaitsi"
+ ],
+ "exit.mist.up.names": [
+  "gora",
+  "igo"
+ ],
+ "exit.mist.south.names": [
+  "hegoaldera",
+  "hegoaldea"
+ ],
+ "exit.mist.west.names": [
+  "mendebaldera",
+  "mendebaldea"
+ ],
+ "exit.mist.down.names": [
+  "behera",
+  "jaitsi"
+ ],
+ "exit.nugget.north.names": [
+  "iparraldera",
+  "iparraldea",
+  "kanpora",
+  "irten"
+ ],
+ "exit.fissure.east.names": [
+  "ekialdera",
+  "ekialdea"
+ ],
+ "exit.fissure.west.names": [
+  "mendebaldera",
+  "mendebaldea"
+ ],
+ "exit.westfissure.east.names": [
+  "ekialdera",
+  "ekialdea"
+ ],
+ "exit.kinghall.up.names": [
+  "gora",
+  "igo"
+ ],
+ "exit.kinghall.north.names": [
+  "iparraldera",
+  "iparraldea"
+ ],
+ "exit.kinghall.south.names": [
+  "hegoaldera",
+  "hegoaldea"
+ ],
+ "exit.silver.south.names": [
+  "hegoaldera",
+  "hegoaldea"
+ ],
+ "exit.silver.north.names": [
+  "iparraldera",
+  "iparraldea"
+ ],
+ "exit.jewelry.north.names": [
+  "iparraldera",
+  "iparraldea",
+  "kanpora",
+  "irten"
+ ],
+ "exit.y2.south.names": [
+  "hegoaldera",
+  "hegoaldea"
+ ],
+ "exit.y2.plugh.names": [
+  "plugh"
+ ],
+ "flag.fissure:bridge_up": "Kristalezko zubi batek zeharkatzen du orain arrakala.",
+ "flag.westfissure:bridge_up": "Kristalezko zubi batek zeharkatzen du orain arrakala.",
+ "say.grate_locked": "Burdin-sarea giltzaz itxita dago.",
+ "say.fissure_wide": "Arrakala zabalegia da jauzi egiteko. Ez dago zeharkatzeko modurik.",
+ "say.snake_blocks": "Ezin zara sugearen ondotik pasatu.",
+ "say.treasures_missing": "Ezin zara oraindik etxera joan: lau altxor daude zain kobazuloan – urrea, diamanteak, zilarra eta bitxiak.",
+ "say.grate_unlocked": "Burdin-sarea irekita dago orain.",
+ "say.bird_flees": "Txoria zure eskueretik kanpo dabil hegaka. Zerbait behar duzu bera gordetzeko.",
+ "say.bird_caught": "Txoria zumezko kaiolan harrapatzen duzu.",
+ "say.snake_driven": "Kaiola irekitzen duzu. Txori txikiak suge berdeari eraso eta zurrunbilo harrigarri batean uxatzen du! Gero hegan doa iluntasunera.",
+ "say.bridge_appears": "Makila astintzen duzu. Kristalezko zubi batek zeharkatzen du orain arrakala.",
+ "say.dwarf_1": "Ipotx txiki bat izkina batetik agertu da, ikusi zaitu, aizkora txiki bat jaurti dizu – huts egin du –, madarikatu eta ihes egin du.",
+ "say.dwarf_2": "Ipotx txiki batek harkaitz baten atzetik begiratzen du, lapurrei buruz zerbait marmarkatu eta desagertzen da.",
+ "say.dwarf_3": "Iluntasunean nonbait ipotx batek barre egiten du. Oihartzunak behin eta berriz errepikatzen du.",
+ "say.hint_lamp": "Kobazuloak ilunak dira. Ba al dago putzu-etxean argia ematen duen zerbait?",
+ "say.hint_lamp_2": "Hartu letoizko lanpara putzu-etxean.",
+ "say.hint_keys": "Putzu-etxeko giltzek zerbait irekitzen dutela dirudi.",
+ "say.hint_grate": "Jarraitu errekari behera, altzairuzko burdin-sareraino.",
+ "say.hint_grate_2": "Burdin-sarean, esan: erabili giltzak burdin-sarean.",
+ "say.hint_cage": "Zumezko kaiola bat dago koskor-pasabidean. Zerbaitek bertan bizi nahiko luke agian.",
+ "say.hint_bird": "Txori txikia ez da geldi geratzen zure eskuetan. Harrapatu kaiolarekin.",
+ "say.hint_snake": "Suge basati batek bidea oztopatzen du. Zerk beldurtu lezake suge bat?",
+ "say.hint_snake_2": "Mendiko Erregearen Aretoan, esan: erabili txoria sugeari.",
+ "say.hint_rod": "Makila beltzak izar herdoildu bat du muturrean – makila magiko moduko bat.",
+ "say.hint_rod_2": "Arrakalaren ondoan, esan: erabili makila arrakalan.",
+ "say.hint_nugget": "Urrea dago Lainoen Aretoaren hegoaldean.",
+ "say.hint_diamonds": "Diamanteek distira egiten dute arrakalaren beste aldean.",
+ "say.hint_silver": "Zilarra Mendiko Erregearen Aretoaren iparraldean dago.",
+ "say.hint_jewelry": "Bitxiak Mendiko Erregearen Aretoaren hegoaldean daude zain.",
+ "say.hint_home": "Eraman altxorrak putzu-etxera eta esan: joan etxera.",
+ "say.hint_home_2": "Hitz magikoek zuzenean eramaten zaituzte putzu-etxera: XYZZY hondakin-gelatik, PLUGH Y2tik."
+}
