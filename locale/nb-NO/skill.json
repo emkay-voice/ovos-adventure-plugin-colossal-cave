@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-colossal-cave.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave",
+  "package_name": "ovos-adventure-plugin-colossal-cave",
+  "pip_spec": "ovos-adventure-plugin-colossal-cave",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Den kolossale grotten",
+  "description": "Et sted i nærheten ligger Den kolossale grotten, der andre har funnet formuer i skatter og gull. Det aller første teksteventyret, av Will Crowther og Don Woods.",
+  "examples": [
+    "spill Den kolossale grotten",
+    "gå inn",
+    "ta lampen",
+    "ta nøklene",
+    "hjelp"
+  ],
+  "tags": [
+    "emkay",
+    "eventyr",
+    "spill"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-colossal-cave/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

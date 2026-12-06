@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-colossal-cave.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave",
+  "package_name": "ovos-adventure-plugin-colossal-cave",
+  "pip_spec": "ovos-adventure-plugin-colossal-cave",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Colossal Cave",
+  "description": "Somewhere nearby is Colossal Cave, where others have found fortunes in treasure and gold. The first text adventure of them all, by Will Crowther and Don Woods.",
+  "examples": [
+    "play Colossal Cave",
+    "go in",
+    "take the lamp",
+    "take the keys",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "adventure",
+    "game"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-colossal-cave/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

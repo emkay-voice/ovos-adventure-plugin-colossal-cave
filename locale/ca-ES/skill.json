@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-colossal-cave.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave",
+  "package_name": "ovos-adventure-plugin-colossal-cave",
+  "pip_spec": "ovos-adventure-plugin-colossal-cave",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "La cova colossal",
+  "description": "A prop d'aquí hi ha la Cova Colossal, on altres han trobat fortunes en tresors i or. La primeríssima aventura de text, de Will Crowther i Don Woods.",
+  "examples": [
+    "juga a La cova colossal",
+    "ves dins",
+    "agafa el llum",
+    "agafa les claus",
+    "ajuda"
+  ],
+  "tags": [
+    "emkay",
+    "aventura",
+    "joc"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-colossal-cave/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

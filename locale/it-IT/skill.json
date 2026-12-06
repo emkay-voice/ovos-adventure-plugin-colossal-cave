@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-colossal-cave.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave",
+  "package_name": "ovos-adventure-plugin-colossal-cave",
+  "pip_spec": "ovos-adventure-plugin-colossal-cave",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "La caverna colossale",
+  "description": "Qui vicino c'è la Caverna Colossale, dove altri hanno trovato fortune in tesori e oro. La primissima avventura testuale, di Will Crowther e Don Woods.",
+  "examples": [
+    "gioca a La caverna colossale",
+    "vai dentro",
+    "prendi la lampada",
+    "prendi le chiavi",
+    "aiuto"
+  ],
+  "tags": [
+    "emkay",
+    "avventura",
+    "gioco"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-colossal-cave/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

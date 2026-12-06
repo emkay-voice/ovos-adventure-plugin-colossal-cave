@@ -103,3 +103,13 @@ def test_the_game_can_be_won(lang):
     for line in WALKTHROUGH[lang]:
         e.handle(line)
     assert g["won"], g
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_the_store_knows_it_in_every_language(lang):
+    """locale/<lang>/skill.json: the name, what it is and what to say, for the skill stores."""
+    import json
+    skill = json.loads((ROOT / "locale" / lang / "skill.json").read_text(encoding="utf-8"))
+    texts = json.loads((ROOT / "locale" / lang / "adventure.json").read_text(encoding="utf-8"))
+    assert skill["name"] == texts["title"] and skill["description"] == texts["about"]
+    assert len(skill["examples"]) >= 3 and texts["title"] in skill["examples"][0]

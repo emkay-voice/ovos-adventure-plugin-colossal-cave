@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-colossal-cave.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave",
+  "package_name": "ovos-adventure-plugin-colossal-cave",
+  "pip_spec": "ovos-adventure-plugin-colossal-cave",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kobazulo erraldoia",
+  "description": "Hemendik gertu dago Kobazulo Erraldoia, non beste batzuek altxorretan eta urretan fortunak aurkitu dituzten. Testu-abentura guztien lehena, Will Crowther eta Don Woodsena.",
+  "examples": [
+    "jolastu Kobazulo erraldoia",
+    "joan barrura",
+    "hartu lanpara",
+    "hartu giltzak",
+    "laguntza"
+  ],
+  "tags": [
+    "emkay",
+    "abentura",
+    "jokoa"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-colossal-cave/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}
