@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-adventure-plugin-colossal-cave"
-version = "0.1.0"
+version = "0.1.1"
 description = "Colossal Cave: the first text adventure of them all, by Will Crowther and Don Woods, as a voice adventure for ovos-skill-adventure - with pictures and music. Made for Emkay."
 readme = "README.md"
 license = {text = "BSD-2-Clause"}

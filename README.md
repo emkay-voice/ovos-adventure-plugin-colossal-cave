@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#4E5D3A' width='50' height='50' style='vertical-align:bottom'/> Colossal Cave
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-colossal-cave/main/icon.png' card_color='#4E5D3A' width='50' height='50' style='vertical-align:bottom'/> Colossal Cave
 
 **The first text adventure of them all – told by voice, with pictures and music.** A voice adventure for
 [ovos-skill-adventure](https://github.com/emkay-voice/ovos-skill-adventure). Made for
