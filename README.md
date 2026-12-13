@@ -56,6 +56,10 @@ words stay XYZZY and PLUGH in every language. The tests win the game in every la
 
 #game #adventure #interactive-fiction #colossal-cave #emkay
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Store & Skills](https://github.com/orgs/emkay-voice/discussions/categories/store-skills) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave/issues).
+
 ## License
 
 BSD-2-Clause, like Open Adventure. Made by [emkay-voice](https://github.com/emkay-voice), maintained by
